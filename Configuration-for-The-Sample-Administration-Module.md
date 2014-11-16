@@ -4,6 +4,7 @@ However, there are a few things you need to do before try out:
 
 - Download [sample_db.sql](https://github.com/cithukyaw/LucidFrame/releases/latest) and install it.
 - Configure `$lc_databases` in `/inc/config.php`.
+- Configure `$lc_sites` in `/inc/config.php`.
 - Configure `$lc_auth` in `/inc/config.php` or `/inc/site.config.php`.
 
 **Note**: To try this with data from **sample_db.sql**, you have to keep the content in `/inc/security.salt` unchanged. But, if you work with your own data, you should change it for your security.
@@ -89,6 +90,30 @@ Configure `$lc_databases` in `/inc/config.php` with your database name and your 
 		)
 	);
     
+## Configuration of Sub-directory for additional site root and namespace
+
+Configure `$lc_sites` in `/inc/config.php` to consider the directory `/app/admin` as an addtional site root and namespace and to let LucidFrame know to include the files from the directories below without specifying the directory name "admin" explicilty in every include:
+
+ *   /app/admin/css
+ *   /app/admin/inc
+ *   /app/admin/helpers
+ *   /app/admin/js
+
+For example, `_css('base.css')` will look for `/app/admin/base.css` while you are in the directory `admin` and it will look for `/css/base.css` while you are in the site root. This also makes the session separated apart from the site root.
+
+#### Syntax
+  	array(
+  		'virtual_folder_name (namespace)'  => 'physical_folder_name_directly_under_app_directory'
+  	)
+
+Here is the configuration needed:
+
+  	$lc_sites = array(
+  		'admin'  => 'admin'
+  	)    
+    
+You could also set 'lc-admin' => 'admin', then you can access http://localhost/LucidFrame/lc-admin.
+
 ## Configure Prerequisites for the Auth Module
 
 You must configure `$lc_auth` in `/inc/config.php` or `/inc/site.config.php`, but the recommended way is to copy `$lc_auth` from `/inc/config.php` to `/inc/site.config.php` and then configure in `site.config.php`.
