@@ -8,6 +8,7 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
   - [Forum](http://groups.google.com/group/phplucidframe)
   - [IRC - #phplucidframe on Freenode](http://webchat.freenode.net/?channels=phplucidframe)
   - [Documentation](http://phplucidframe.sithukyaw.com/cookbook)
+  - [The Road of LucidFrame Development](https://trello.com/b/zj5l6GP1/phplucidframe-development)
 - [License](https://github.com/cithukyaw/LucidFrame/blob/master/LICENSE.txt)
 
 ## Releases
