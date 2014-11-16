@@ -6,7 +6,7 @@
 * Added date and time validation rules.
 * Added cookie helpers for set/get/delete cookies - `cookie_set()`, `cookie_get()` and `cookie_delete()`.
 * Autoloading resources - funtionality for loading and unloading library files or vendor files from `inc/autoload.php`.
-* [Savant3, the Template Engine](http://phpsavant.com/), compatibility. The integration usage is available in the document and the LucidFrame wiki.
+* [Savant3, the Template Engine](http://phpsavant.com/), compatibility. The integration usage is available in the document and [the LucidFrame wiki](https://github.com/cithukyaw/LucidFrame/wiki/Integration-of-Savant,-The-Simple-Template-System).
 * Added a helper `Form::value()` to set the value of an input or textarea and that allows you to safely use HTML and characters within form elements.
 * Added `Form::checked()` and `Form::selected()` to check/select check boxes, radio buttons and drop-down lists.
 * Utility of unlimited dot notation access to associated array for `_g()` and `_cfg()`.
