@@ -99,7 +99,7 @@ Configure `$lc_sites` in `/inc/config.php` to consider the directory `/app/admin
  *   /app/admin/helpers
  *   /app/admin/js
 
-For example, `_css('base.css')` will look for `/app/admin/base.css` while you are in the directory `admin` and it will look for `/css/base.css` while you are in the site root. This also makes the session separated apart from the site root.
+For example, `_css('base.css')` will look for `/app/admin/base.css` while you are in the directory `admin` and it will look for `/css/base.css` while you are in the site root. This also makes the session apart from the site root.
 
 #### Syntax
   	array(
@@ -112,7 +112,7 @@ Here is the configuration needed:
   		'admin'  => 'admin'
   	)    
     
-You could also set 'lc-admin' => 'admin', then you can access http://localhost/LucidFrame/lc-admin.
+You could also set `'lc-admin' => 'admin'`, then you can access http://localhost/LucidFrame/lc-admin.
 
 ## Configure Prerequisites for the Auth Module
 
