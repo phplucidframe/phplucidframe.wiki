@@ -3,18 +3,20 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
 - [Main README](https://github.com/cithukyaw/LucidFrame/blob/master/README.md) -- please read this first.
 - Online resources
   - [Homepage](http://phplucidframe.sithukyaw.com)
+  - [Documentation](http://phplucidframe.sithukyaw.com/cookbook)
+  - [API](http://phplucidframe.sithukyaw.com/api)
+  - [Forum](http://groups.google.com/group/phplucidframe)
+  - [Gitter.im](https://gitter.im/cithukyaw/LucidFrame)
+  - [IRC - #phplucidframe on Freenode](http://webchat.freenode.net/?channels=phplucidframe)
   - [Facebook](http://fb.com/lucidframe.myanmar)
   - [Twitter - @phplucidframe](http://twitter.com/phplucidframe)
-  - [Forum](http://groups.google.com/group/phplucidframe)
-  - [IRC - #phplucidframe on Freenode](http://webchat.freenode.net/?channels=phplucidframe)
-  - [Documentation](http://phplucidframe.sithukyaw.com/cookbook)
   - [The Road of LucidFrame Development](https://trello.com/b/zj5l6GP1/phplucidframe-development)
 - [Contributing](https://github.com/cithukyaw/LucidFrame/blob/master/CONTRIBUTING.md)
 - [License](https://github.com/cithukyaw/LucidFrame/blob/master/LICENSE.txt)
 
 ## Releases
 
-- [Downloads](http://phplucidframe.sithukyaw.com)
+- [Downloads](http://phplucidframe.sithukyaw.com/downloads)
 - Release Notes
   - [Release 1.0.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.0)
   - [Release 1.1.0 beta](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.1.0)
