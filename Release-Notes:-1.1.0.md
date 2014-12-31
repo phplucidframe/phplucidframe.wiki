@@ -1,4 +1,24 @@
-## What's New in Release 1.1.0 beta
+## What's New in Release 1.1.0-rc
+
+* Installable by composer
+	`{
+		"require": {
+			"lucidframe/phplucidframe": "1.1.0-rc"
+		}
+	}`
+* Added `/inc/site.config.default.php` which should be copied and renamed to `/inc/site.config.php` by user.
+* Added `/inc/config.default.php` which should be copied and renamed to `/inc/config.php` by user.
+* Renamed `/inc/security.salt` to `/inc/.secret`.
+* Added a utility function `_redirect301()` for 301 redirect.
+* Added a utility function `_isBot()` that detects the current page visited by a search bot or crawler.
+* Added a new utility function `_image()` which displays the entire image tag according to the (optional) dimension.
+* Added jquery ui css include by default in `/inc/tpl/head.php`
+* Added a directory path constant `IMAGE` to `images/`.
+* `File::img()` is changed accepting the desired dimension argument in the format of "widthxheight".
+* Added `DIRECTORY_SEPARATOR` available as `_DS_`.
+* Used faster string search function for performance reason.
+
+## Since Release 1.1.0 beta
 
 * Minimal PHP version requirement updated. The requirement is now changed to **5.2.0**.
 * Handy session configuration of array in config.php.
@@ -35,6 +55,8 @@
 
 ## Minor Changes & Bug Fixes
 
+* Default meta description is not rendered if it is not defined explicitly.
+* Fixed `FilesMatch` for protected files and directories in `.htaccess`
 * Validate `HTTP_REFERER` without "www" in form submission.
 * Removed `eval()` from the validation helper for performance reason.
 * Force to show security warning when mcrypt extension is enabled in the server and the default salt is used.
