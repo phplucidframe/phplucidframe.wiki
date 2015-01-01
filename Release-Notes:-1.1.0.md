@@ -1,11 +1,6 @@
 ## What's New in Release 1.1.0-rc
 
-* Installable by composer
-	`{
-		"require": {
-			"lucidframe/phplucidframe": "1.1.0-rc"
-		}
-	}`
+* Installable by composer `composer require lucidframe/phplucidframe:~1.1.0-rc` or `php composer.phar require lucidframe/phplucidframe:~1.1.0-rc`
 * Added `/inc/site.config.default.php` which should be copied and renamed to `/inc/site.config.php` by the developer.
 * Added `/inc/config.default.php` which should be copied and renamed to `/inc/config.php` by the developer.
 * Renamed `/inc/security.salt` to `/inc/.secret`.
