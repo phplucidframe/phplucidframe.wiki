@@ -6,8 +6,8 @@
 			"lucidframe/phplucidframe": "1.1.0-rc"
 		}
 	}`
-* Added `/inc/site.config.default.php` which should be copied and renamed to `/inc/site.config.php` by user.
-* Added `/inc/config.default.php` which should be copied and renamed to `/inc/config.php` by user.
+* Added `/inc/site.config.default.php` which should be copied and renamed to `/inc/site.config.php` by the developer.
+* Added `/inc/config.default.php` which should be copied and renamed to `/inc/config.php` by the developer.
 * Renamed `/inc/security.salt` to `/inc/.secret`.
 * Added a utility function `_redirect301()` for 301 redirect.
 * Added a utility function `_isBot()` that detects the current page visited by a search bot or crawler.
