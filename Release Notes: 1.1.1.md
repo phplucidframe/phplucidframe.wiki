@@ -1,3 +1,8 @@
+## What's New in Release 1.1.1
+
+* Added `timeFormat` option for date and time validation rules
+* Bug fix for time validation check.
+
 ## What's New in Release 1.1.0-rc
 
 * Installable by composer `composer require lucidframe/phplucidframe:~1.1.0-rc` or `php composer.phar require lucidframe/phplucidframe:~1.1.0-rc`
