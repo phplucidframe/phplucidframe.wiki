@@ -1,15 +1,15 @@
 LucidFrame includes the sample administration module to try out and to check the code sample for scaffolding purpose. The code is in the directory `/app/admin` and you can browse http://localhost/LucidFrame/admin where "LucidFrame" could be your project name.
 
-However, there are a few things you need to do before try out:
+However, there are a few steps you have to do before try out:
 
-- Download [sample_db.sql](https://github.com/cithukyaw/LucidFrame/releases/latest) and install it.
-- Configure `$lc_databases` in `/inc/config.php`.
-- Configure `$lc_sites` in `/inc/config.php`.
-- Configure `$lc_auth` in `/inc/config.php` or `/inc/site.config.php`.
+1. Download [sample_db.sql](https://github.com/cithukyaw/LucidFrame/releases/latest) and install it.
+2. Configure `$lc_databases` in `/inc/config.php`.
+3. Configure `$lc_sites` in `/inc/config.php`.
+4. Configure `$lc_auth` in `/inc/config.php` or `/inc/site.config.php`.
 
 **Note**: To try this with data from **sample_db.sql**, you have to keep the content in `/inc/security.salt` unchanged. But, if you work with your own data, you should change it for your security.
 
-## Download sample.db.sql
+## 1. Download sample.db.sql
 
 Download [sample_db.sql](https://github.com/cithukyaw/LucidFrame/releases/latest) and import it via phpMyAdmin or any other GUI tool. The sample database contains the following table structure and a few sample data, but data is not stated here:
 
@@ -74,7 +74,7 @@ Download [sample_db.sql](https://github.com/cithukyaw/LucidFrame/releases/latest
 	  PRIMARY KEY (`uid`)
 	) ENGINE=InnoDB  DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci AUTO_INCREMENT=3 ;    
 
-## Configure Database Setting
+## 2. Configure Database Setting
 
 Configure `$lc_databases` in `/inc/config.php` with your database name and your database settings, for example,
 
@@ -90,7 +90,7 @@ Configure `$lc_databases` in `/inc/config.php` with your database name and your 
 		)
 	);
     
-## Configuration of Sub-directory for additional site root and namespace
+## 3. Configuration of Sub-directory for additional site root and namespace
 
 Configure `$lc_sites` in `/inc/config.php` to consider the directory `/app/admin` as an addtional site root and namespace and to let LucidFrame know to include the files from the directories below without specifying the directory name "admin" explicilty in every include:
 
@@ -114,7 +114,7 @@ Here is the configuration needed:
     
 You could also set `'lc-admin' => 'admin'`, then you can access http://localhost/LucidFrame/lc-admin.
 
-## Configure Prerequisites for the Auth Module
+## 4. Configure Prerequisites for the Auth Module
 
 You must configure `$lc_auth` in `/inc/config.php` or `/inc/site.config.php`, but the recommended way is to copy `$lc_auth` from `/inc/config.php` to `/inc/site.config.php` and then configure in `site.config.php`.
 
@@ -131,4 +131,4 @@ According to the sample data provided, the configuration could be as below:
     
 The default sample user is username: `admin` and password: `password`. As the passwords of the default users are encrypted with the default security salt, you have to keep the salt unchanged to try out.
 
-That's all! You can browse and run http://localhost/LucidFrame/admin
+That's all! You can browse and run http://localhost/LucidFrame/admin or http://localhost/YourProjectName/admin
