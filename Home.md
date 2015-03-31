@@ -23,3 +23,7 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
   - [Release 1.2.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.2.0)
   - [Release 1.1.1](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.1.1)
   - [Release 1.0.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.0.0)
+
+## Upgrading
+
+- [Upgrading from Previous Versions](https://github.com/cithukyaw/LucidFrame/wiki/Upgrade)
