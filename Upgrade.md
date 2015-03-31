@@ -8,7 +8,6 @@ This document describes how to update/upgrade your LucidFrame site from one vers
 
 * If you are upgrading to LucidFrame version **x.y.z**, then **x** is known as the major version number, and **y.z** is known as the minor version number. The download file will be named LucidFrame-x.y.z.zip (or LucidFrame-x.y.z.zip).
 * All directories mentioned in this document are relative to the directory of your LucidFrame installation.
-* Make a full backup of all files, directories, and your database(s) before starting, and save it outside your LucidFrame installation directory.
 
 ## How to Upgrade
 
