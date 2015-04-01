@@ -1,3 +1,7 @@
+## Download
+
+Download at http://phplucidframe.sithukyaw.com/downloads
+
 ## What's New in Release 1.3.0
 
 * A script out of auto-bootstrap is allowed to bootstrap with LucidFrame environment explicitly using `chdir('/path/to/root');` and `require_once('bootstrap.php');`.
