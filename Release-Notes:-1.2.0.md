@@ -1,3 +1,7 @@
+## Download
+
+Download at http://phplucidframe.sithukyaw.com/downloads
+
 ## What's New in Release 1.2.0
 
 * `db_and()` and `db_or()`, formerly `db_conditionAND()` and `db_condtionOR()`, are fully integrated into `db_update()`, `db_delete()` and `db_delete_multi()`. `db_select()` is WIP.
