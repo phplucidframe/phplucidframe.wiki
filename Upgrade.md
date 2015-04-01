@@ -2,13 +2,12 @@
 
 From time to time, there will be minor updates to LucidFrame core. If the release is designated as a security update, you should apply the update as soon as you can. Otherwise, you may choose to apply the update at any time to receive the bug fixes it contains. There are also major release upgrades; these you may want to apply so you have all the new and powerful features.
 
-This document describes generally how to update/upgrade your LucidFrame site from one version to another version; for example, from **1.2.0** to **1.3.0**, or from **1.0.0** to **1.3.0**.
+This document describes generally how to update/upgrade your LucidFrame site from one version to another version; for example, from **1.2.0** to **1.3.0**, or from **1.0.0** to **1.3.0**. There may be specific document for upgrading from a specific version to another version.
 
 ### Definitions
 
 * If you are upgrading to LucidFrame version **x.y.z**, then **x** is known as the major version number, and **y.z** is known as the minor version number. The download file will be named LucidFrame-x.y.z.zip (or LucidFrame-x.y.z.zip).
 * All directories mentioned in this document are relative to the directory of your LucidFrame installation.
-* There may be specific document for upgrading from a specific version to another version.
 
 ## How to Upgrade
 
