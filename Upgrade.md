@@ -2,7 +2,7 @@
 
 From time to time, there will be minor updates to LucidFrame core. If the release is designated as a security update, you should apply the update as soon as you can. Otherwise, you may choose to apply the update at any time to receive the bug fixes it contains. There are also major release upgrades; these you may want to apply so you have all the new and powerful features.
 
-This document describes how to update/upgrade your LucidFrame site from one version to another version; for example, from **1.2.0** to **1.3.0**, or from **1.0.0** to **1.3.0**.
+This document describes generally how to update/upgrade your LucidFrame site from one version to another version; for example, from **1.2.0** to **1.3.0**, or from **1.0.0** to **1.3.0**. There may be specific document for upgrading from a specific version to another version.
 
 ### Definitions
 
@@ -15,12 +15,12 @@ This document describes how to update/upgrade your LucidFrame site from one vers
 2. Remove all files located in LucidFrame's root directory:
    * `.editorconfig`
    * `.gitignore`
-   * `.htaccess` (any modification to this file will have to be re-applied manually later)
+   * `.htaccess` (any modification to this file will have to be re-applied manually after the step 8)
    * `bootstrap.php`
    * `CONTRIBUTING.md`
    * `index.php`
    * `LICENSE`
-   * `robots.txt` (any modification to this file will have to be re-applied manually later)
+   * `robots.txt` (any modification to this file will have to be re-applied manually after the step 8)
    * `VERSION`
 3. Remove the original install files in the `css` directory. If you added any custom files in that directory, keep them otherwise you can remove the entire `css` directory.
 4. Remove the `helpers` directory.
@@ -28,12 +28,17 @@ This document describes how to update/upgrade your LucidFrame site from one vers
 6. Remove the `/inc/tpl` directory and remove the following files of the `inc` directory:
    * `asyn-file-uploader.php`
    * `bootstrap.php`
-   * `config.default.php`
+   * `config.default.php` (**>=1.1.0-rc**)
    * `lc.inc`
    * `README.txt`
-   * `site.config.default.php`  
+   * `site.config.default.php` (**>=1.1.0-rc**)  
 
-   Keep the other files such as `.secret`, `config.php`, `site.config.php` and any custom files you added in the `inc` directory.
+   Keep the other files such as `.secret` (or `security.salt` in **<=1.1.0 beta**), `config.php`, `site.config.php` and any custom files you added in the `inc` directory.  
+
+   For the version **<=1.1.0 beta**, remove `config.php` and `site.config.php` and any modification made to those files such as database settings, language settings, etc. will have to be re-applied after the step 8. 
+
+   For the version **<=1.0.0**, there is no directory `/inc/tpl` and all files in that directory are relative directly to `/inc`.
+
 7. If you don't have any custom files added in the `js` directory, remove the entire `js` directory, otherwise just remove the following files:
    * `jquery-x.y.z.min.js`
    * `jquery-ui-x.y.z.custom.js`
@@ -41,9 +46,9 @@ This document describes how to update/upgrade your LucidFrame site from one vers
    * `LC.js`
 8. Download the latest recommended LucidFrame release from http://phplucidframe.sithukyaw.com to a directory outside of your web root. Extract the archive. Copy the files (mentioned in the step 2) and the directories `css`, `helpers`, `images`, `inc`, `js` into your LucidFrame directory.
 9. Re-apply any modifications to files such as `.htaccess` or `robots.txt`.
-10. Compare the changes of `/inc/config.default.php` from the previous version. See the figure below. If there is any changes, apply them to your `/inc/config.php`.
-11. Compare the changes of `/inc/site.config.default.php` from the previous version. See the figure below. If there is any changes, apply them to your `/inc/site.config.php`.
-12. Compare the changes of `/inc/tpl/head.php` from the previous version. See the figure below. If there is any changes, apply them to your `/app/inc/tpl/head.php`.
+10. Compare the changes of `/inc/config.default.php` (or `inc/config.php` in **<=1.1.0 beta**) from the previous version. See the figure below. If there is any changes, apply them to your `/inc/config.php`.
+11. Compare the changes of `/inc/site.config.default.php` (or `inc/site.config.php` in **<=1.1.0 beta**) from the previous version. See the figure below. If there is any changes, apply them to your `/inc/site.config.php`.
+12. Compare the changes of `/inc/tpl/head.php` (or `inc/head.php` in **<=1.0.0**) from the previous version. See the figure below. If there is any changes, apply them to your `/app/inc/tpl/head.php` (or `/app/inc/head.php` in **<=1.0.0**).
 13. If you used and updated the original install `/css/base.css`, compare the changes of `/css/base.css` from the previous version and if there is any changes, apply them to the file.
 
 ![Comparing Changes](http://phplucidframe.sithukyaw.com/images/lucidframe-comparing-changes.png)
