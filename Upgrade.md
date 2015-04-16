@@ -47,7 +47,7 @@ This document describes generally how to update/upgrade your LucidFrame site fro
    * `LC.js`
 9. Download the latest recommended LucidFrame release from http://phplucidframe.sithukyaw.com to a directory outside of your web root. Extract the archive. Copy the files (mentioned in the step 3) and the directories `css`, `helpers`, `images`, `inc`, `js` into your LucidFrame directory.
 10. Re-apply any modifications to files such as `.htaccess` or `robots.txt`.
-11. Compare the changes of `/inc/config.default.php` (or `inc/config.php` in **<=1.1.0 beta**) from the previous version. See the figure below. If there is any changes, apply them to your `/inc/config.php`.
+11. Compare the changes of `/inc/config.default.php` (or `inc/config.php` in **<=1.1.0 beta**) from the previous version. See the figure below. If there is any changes, apply them to your `/inc/config.php`. You can also use an external diff tool such as [WinMerge](http://winmerge.org/), [KDiff3](http://kdiff3.sourceforge.net/), etc.
 12. Compare the changes of `/inc/site.config.default.php` (or `inc/site.config.php` in **<=1.1.0 beta**) from the previous version. See the figure below. If there is any changes, apply them to your `/inc/site.config.php`.
 13. Compare the changes of `/inc/tpl/head.php` (or `inc/head.php` in **<=1.0.0**) from the previous version. See the figure below. If there is any changes, apply them to your `/app/inc/tpl/head.php` (or `/app/inc/head.php` in **<=1.0.0**).
 14. If you used and updated the original install `/css/base.css`, compare the changes of `/css/base.css` from the previous version and if there is any changes, apply them to your `/css/base.css`.
