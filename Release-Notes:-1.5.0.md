@@ -2,7 +2,7 @@
 
 Download at http://phplucidframe.sithukyaw.com/downloads
 
-## What's New in Release 1.3.0
+## What's New in Release 1.5.0
 
 * **SECURITY**: Improve sanitizing methods for `GET` and `POST`.
 * **SECURITY**: Improve XSS protection.
@@ -82,6 +82,9 @@ foreach ($array as $a) {
 
 ## Documentation Update
 
-The following are new updates in [PDF documentation](http://phplucidframe.sithukyaw.com/cookbook).
-
+The following are new updates in [PDF documentation](http://phplucidframe.sithukyaw.com/cookbook).  
 ??
+
+## Next Up
+
+We know that [PHP 5.3 has reached its end of life](http://php.net/supported-versions.php), however, the current minimum PHP requirement of LucidFrame, 5.2 is super-old and super-outdated. Nowadays we believe almost all hosting providers support at least PHP 5.3.x. Thus, **the next version will be changed the minimum requirement of PHP to 5.3.x**.
