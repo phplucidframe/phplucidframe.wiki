@@ -17,6 +17,7 @@ This document describes generally how to update/upgrade your LucidFrame site fro
    * `.editorconfig`
    * `.gitignore`
    * `.htaccess` (any modification to this file will have to be re-applied manually after the step 9)
+   * `.jshintrc` (**>=1.5.0**)
    * `bootstrap.php` (**>=1.3.0**)
    * `CONTRIBUTING.md`
    * `index.php`
