@@ -40,10 +40,11 @@ This document describes generally how to update/upgrade your LucidFrame site fro
 
    For the version **<=1.0.0**, there is no directory `/inc/tpl` and all files in that directory are relative directly to `/inc`.
 
-8. If you don't have any custom files added in the `js` directory, remove the entire `js` directory, otherwise just remove the following files:
-   * `jquery-x.y.z.min.js`
-   * `jquery-ui-x.y.z.custom.js`
-   * `jquery-ui-x.y.z.custom.min.js`
+8. If you don't have any custom files added in the `js` directory, remove the entire `js` directory, otherwise just remove the following directory and files:
+   * `vendor/` (**>=1.5.0**)
+   * `jquery-x.y.z.min.js` (**<=1.3.0**)
+   * `jquery-ui-x.y.z.custom.js` (**<=1.3.0**)
+   * `jquery-ui-x.y.z.custom.min.js` (**<=1.3.0**)
    * `LC.js`
 9. Download the latest recommended LucidFrame release from http://phplucidframe.sithukyaw.com to a directory outside of your web root. Extract the archive. Copy the files (mentioned in the step 3) and the directories `css`, `helpers`, `images`, `inc`, `js` into your LucidFrame directory.
 10. Re-apply any modifications to files such as `.htaccess` or `robots.txt`.
