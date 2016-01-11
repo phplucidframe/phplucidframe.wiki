@@ -1,13 +1,11 @@
-LucidFrame includes the sample administration module to try out and to check the code sample for scaffolding purpose. The code is in the directory `/app/admin` and you can browse http://localhost/LucidFrame/admin where "LucidFrame" could be your project name.
+LucidFrame includes the sample administration module to try out and to check the code sample for scaffolding purpose. The code is in the directory `/app/admin` and you can browse `http://localhost/LucidFrame/admin` where "LucidFrame" could be your project name.
 
 However, there are a few steps you have to do before try out:
 
 1. Download [sample_db.sql](https://github.com/cithukyaw/LucidFrame/releases/latest) and install it.
-2. Configure `$lc_databases` in `/inc/config.php`.
+2. Configure `db.default` in `/inc/parameters/development.php`.
 3. Configure `$lc_sites` in `/inc/config.php`.
 4. Configure `$lc_auth` in `/inc/config.php` or `/inc/site.config.php`.
-
-**Note**: To try this with data from **sample_db.sql**, you have to keep the content in `/inc/security.salt` unchanged. But, if you work with your own data, you should change it for your security.
 
 ## 1. Download sample.db.sql
 
@@ -76,19 +74,22 @@ Download [sample_db.sql](https://github.com/cithukyaw/LucidFrame/releases/latest
 
 ## 2. Configure Database Setting
 
-Configure `$lc_databases` in `/inc/config.php` with your database name and your database settings, for example,
+Configure `db` in `/inc/parameters/development.php` with your database name and your database settings, for example,
 
-	$lc_databases = array(
-		'default' => array(
-			'engine' 	=> 'mysqli',
-			'host'		=> 'localhost',
-			'database'	=> 'lucid_blog',
-			'username'	=> 'root',
-			'password'	=> '',
-			'prefix'	=> '',
-			'collation'	=> 'utf8_general_ci'
-		)
-	);
+    // ...
+    'db' => array(
+        'default' => array(
+            'engine'    => 'mysql',
+            'host'      => 'localhost',
+            'port'      => '',
+            'database'  => 'lucid_blog',
+            'username'  => 'root',
+            'password'  => '',
+            'prefix'    => '',
+            'collation' => 'utf8_general_ci'
+        )
+    ),
+    // ...
     
 ## 3. Configuration of Sub-directory for additional site root and namespace
 
@@ -129,6 +130,4 @@ According to the sample data provided, the configuration could be as below:
 		'perms'	=> array()
 	);
     
-The default sample user is username: `admin` and password: `password`. As the passwords of the default users are encrypted with the default security salt, you have to keep the salt unchanged to try out.
-
-That's all! You can browse and run http://localhost/LucidFrame/admin or http://localhost/YourProjectName/admin
+That's all! You can browse and run http://localhost/LucidFrame/admin or http://localhost/YourProjectName/admin. The default sample admin username is `admin` and just leave password blank.
