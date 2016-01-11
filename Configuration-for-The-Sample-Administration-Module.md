@@ -130,4 +130,4 @@ According to the sample data provided, the configuration could be as below:
 		'perms'	=> array()
 	);
     
-That's all! You can browse and run http://localhost/LucidFrame/admin or http://localhost/YourProjectName/admin. The default sample admin username is `admin` and just leave password blank.
+That's all! You can browse and run `http://localhost/LucidFrame/admin` or `http://localhost/YourProjectName/admin`. The default sample admin username is `admin` and just leave password blank.
