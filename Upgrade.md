@@ -23,6 +23,7 @@ This document describes generally how to update/upgrade your LucidFrame site fro
    * `CONTRIBUTING.md`
    * `index.php`
    * `LICENSE`
+   * `lucidframe` (**>=1.11.0**)
    * `robots.txt` (any modification to this file will have to be re-applied manually after the step 9)
    * `VERSION`
 4. Remove the original install files in the `css` directory. If you added any custom files in that directory, keep them otherwise you can remove the entire `css` directory.
