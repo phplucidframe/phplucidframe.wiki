@@ -1,6 +1,6 @@
 Welcome to the PHPLucidFrame wiki! Here are some resources to help you get started.
 
-- [Main README](https://github.com/cithukyaw/LucidFrame/blob/master/README.md) -- please read this first.
+- [Main README](https://github.com/phplucidframe/phplucidframe/blob/master/README.md) -- please read this first.
 - Online resources
   - [Homepage](http://phplucidframe.sithukyaw.com)
   - [Documentation](http://phplucidframe.sithukyaw.com/cookbook)
@@ -18,16 +18,16 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
 
 - [Downloads](http://phplucidframe.sithukyaw.com/downloads)
 - Release Notes
-  - [Release 1.11.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.11.0)
-  - [Release 1.10.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.10.0)
-  - [Release 1.9.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.9.0)
-  - [Release 1.6.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.6.0)
-  - [Release 1.5.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.5.0)
-  - [Release 1.3.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.3.0)
-  - [Release 1.2.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.2.0)
-  - [Release 1.1.1](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.1.1)
-  - [Release 1.0.0](https://github.com/cithukyaw/LucidFrame/wiki/Release-Notes:-1.0.0)
+  - [Release 1.11.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.11.0)
+  - [Release 1.10.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.10.0)
+  - [Release 1.9.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.9.0)
+  - [Release 1.6.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.6.0)
+  - [Release 1.5.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.5.0)
+  - [Release 1.3.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.3.0)
+  - [Release 1.2.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.2.0)
+  - [Release 1.1.1](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.1.1)
+  - [Release 1.0.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.0.0)
 
 ## Upgrading
 
-- [Upgrading from Previous Versions](https://github.com/cithukyaw/LucidFrame/wiki/Upgrade)
+- [Upgrading from Previous Versions](https://github.com/phplucidframe/phplucidframe/wiki/Upgrade)
