@@ -50,7 +50,7 @@ This document describes generally how to update/upgrade your LucidFrame site fro
    * `jquery-ui-x.y.z.custom.js` (**<=1.3.0**)
    * `jquery-ui-x.y.z.custom.min.js` (**<=1.3.0**)
    * `LC.js`
-10. Download the latest recommended LucidFrame release from http://phplucidframe.sithukyaw.com to a directory outside of your web root. Extract the archive. Copy the files (mentioned in the step 3) and the following directories into your LucidFrame directory:
+10. Download the latest recommended LucidFrame release from http://phplucidframe.github.io to a directory outside of your web root. Extract the archive. Copy the files (mentioned in the step 3) and the following directories into your LucidFrame directory:
    * `css` 
    * `helpers` or `lib` (as of version 1.11.0, `helpers` is moved into `lib`)
    * `images`
@@ -64,11 +64,11 @@ This document describes generally how to update/upgrade your LucidFrame site fro
 
 ## Comparing Changes
 
-You can compare the changes across the release versions by going to `https://github.com/cithukyaw/LucidFrame/compare/{from-version}...{to-version}`, for example, if you are comparing the changes between v1.10.0 and v1.11.0, you should go to https://github.com/cithukyaw/LucidFrame/compare/v1.10.0...v1.11.0 and check the "File changed"  tab.
+You can compare the changes across the release versions by going to `https://github.com/phplucidframe/phplucidframe/compare/{from-version}...{to-version}`, for example, if you are comparing the changes between v1.10.0 and v1.11.0, you should go to https://github.com/phplucidframe/phplucidframe/compare/v1.10.0...v1.11.0 and check the "File changed"  tab.
 
 ![Comparing Changes](http://phplucidframe.sithukyaw.com/images/lucidframe-comparing-changes.png)
 
 ---------------------------
 ## Download
 
-Download at http://phplucidframe.sithukyaw.com/downloads
+Download at http://phplucidframe.github.io/downloads
