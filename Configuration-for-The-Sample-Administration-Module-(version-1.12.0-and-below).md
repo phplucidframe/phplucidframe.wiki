@@ -1,4 +1,4 @@
-*This is valid only for the version lower than 1.14.0*
+*This is valid only for the version 1.12.0 and below*
 ***
 
 LucidFrame includes the sample administration module to try out and to check the code sample for scaffolding purpose. The code is in the directory `/app/admin` and you can browse `http://localhost/LucidFrame/admin` where "LucidFrame" could be your project name.
