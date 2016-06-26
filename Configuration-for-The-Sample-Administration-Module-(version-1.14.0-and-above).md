@@ -2,7 +2,7 @@
 *This is valid for the version 1.14.0 and above*
 ***
 
-PHPLucidFrame includes the sample administration module to try out and to check the code sample for scaffolding purpose. The code is in the directory `/app/admin` and you can browse `http://localhost/phplucidframe/admin` where "phplucidframe" could be your project name.
+PHPLucidFrame includes the sample administration module to try out and to check the code sample for scaffolding purpose. The code is in the directory `/app/admin` and you can browse `http://localhost/phplucidframe/admin` where **phplucidframe** could be your project name.
 
 However, there are a few steps you have to do before try out:
 
@@ -69,7 +69,7 @@ PHPLucidFrame also provides a set of sample data in `/db/seed/sample/`. Import t
 
 ## 5. Configuration of Sub-directory for additional site root and namespace
 
-Configure `$lc_sites` in `/inc/config.php` to consider the directory `/app/admin` as an additional site root and namespace and to let LucidFrame know to include the files from the directories below without specifying the directory name "admin" explicilty in every include:
+Configure `$lc_sites` in `/inc/config.php` to consider the directory `/app/admin` as an additional site root and namespace. It lets PHPLucidFrame know to include the files in the following directories without specifying the directory name "/admin" explicitly in every include:
 
  *   `/app/admin/assets/css`
  *   `/app/admin/assets/js`
@@ -91,7 +91,7 @@ Here is the configuration needed:
     
 You could also set `'lc-admin' => 'admin'`, then you can access http://localhost/phplucidframe/lc-admin.
 
-## 4. Configure prerequisites for the Auth Module
+## 4. Configure Prerequisites for the Auth Module
 
 You must configure `$lc_auth` in `/inc/config.php` or `/inc/site.config.php`, but the recommended way is to copy `$lc_auth` from `/inc/config.php` to `/inc/site.config.php` and then configure in `site.config.php`.
 
