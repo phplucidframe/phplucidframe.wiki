@@ -10,7 +10,7 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
   - [Gitter.im](https://gitter.im/cithukyaw/LucidFrame)
   - [Facebook](http://fb.com/lucidframe.myanmar)
   - [Twitter - @phplucidframe](http://twitter.com/phplucidframe)
-  - [The Road of LucidFrame Development](https://trello.com/b/zj5l6GP1/phplucidframe-development)
+  - [The Road of PHPLucidFrame Development](https://trello.com/b/zj5l6GP1/phplucidframe-development)
 - [Contributing](https://github.com/cithukyaw/LucidFrame/blob/master/CONTRIBUTING.md)
 - [License](https://github.com/cithukyaw/LucidFrame/blob/master/LICENSE.txt)
 
@@ -18,6 +18,7 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
 
 - [Downloads](http://phplucidframe.sithukyaw.com/downloads)
 - Release Notes
+  - [Release 1.15.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.15.0)
   - [Release 1.14.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.14.0)
   - [Release 1.12.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.12.0)
   - [Release 1.11.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.11.0)
