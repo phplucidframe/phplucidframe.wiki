@@ -1,5 +1,5 @@
 ***
-*This is valid for the version 1.14.0 and above*
+*This is only valid for the version >= 1.14.0*
 ***
 
 PHPLucidFrame includes the sample administration module to try out and to check the code sample for scaffolding purpose. The code is in the directory `/app/admin` and you can browse `http://localhost/phplucidframe/admin` where **phplucidframe** could be your project name.
