@@ -2,7 +2,7 @@
 
 Download at http://www.phplucidframe.com/downloads
 
-## What's New in Release 1.15.0
+## What's New in Release 1.16.0
 
 * Add a new command `php lucidframe schema:build`.
 * Add client-side sluggable function `LC.Form.slug(str)`.
