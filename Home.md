@@ -2,22 +2,24 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
 
 - [Main README](https://github.com/phplucidframe/phplucidframe/blob/master/README.md) -- please read this first.
 - Online resources
-  - [Homepage](http://phplucidframe.sithukyaw.com)
-  - [Documentation](http://phplucidframe.sithukyaw.com/cookbook)
-  - [API](http://phplucidframe.sithukyaw.com/api)
+  - [Homepage](http://www.phplucidframe.com)
+  - [Documentation](http://www.phplucidframe.com/cookbook)
+  - [API](http://www.phplucidframe.com/api)
   - [StackOverflow](http://stackoverflow.com/questions/tagged/phplucidframe)
   - [Forum](http://groups.google.com/group/phplucidframe)
   - [Gitter.im](https://gitter.im/cithukyaw/LucidFrame)
   - [Facebook](http://fb.com/lucidframe.myanmar)
   - [Twitter - @phplucidframe](http://twitter.com/phplucidframe)
   - [The Road of PHPLucidFrame Development](https://trello.com/b/zj5l6GP1/phplucidframe-development)
-- [Contributing](https://github.com/cithukyaw/LucidFrame/blob/master/CONTRIBUTING.md)
-- [License](https://github.com/cithukyaw/LucidFrame/blob/master/LICENSE.txt)
+- [Contributing](https://github.com/phplucidframe/phplucidframe/blob/master/CONTRIBUTING.md)
+- [License](https://github.com/phplucidframe/phplucidframe/blob/master/LICENSE.txt)
 
 ## Releases
 
-- [Downloads](http://phplucidframe.sithukyaw.com/downloads)
+- [Downloads](http://www.phplucidframe.com/downloads)
 - Release Notes
+  - [Release 1.16.1](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.16.1)
+  - [Release 1.16.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.16.0)
   - [Release 1.15.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.15.0)
   - [Release 1.14.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.14.0)
   - [Release 1.12.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.12.0)
