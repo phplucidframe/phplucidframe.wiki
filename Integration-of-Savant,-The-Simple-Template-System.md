@@ -1,10 +1,10 @@
-[Savant](http://phpsavant.com/) is a powerful but lightweight object-oriented template system for PHP. Unlike other template systems, Savant by default does not compile your templates into PHP; instead, it uses PHP itself as its template language so you don't need to learn a new markup system.
+**Savant** is a powerful but lightweight object-oriented template system for PHP. Unlike other template systems, Savant by default does not compile your templates into PHP; instead, it uses PHP itself as its template language so you don't need to learn a new markup system.
 
-You can easily integrate it into LucidFame. Here are the few steps you need to do:
+You can easily integrate it into PHPLucidFame. Here are the few steps you need to do:
 
 ## Download Savant
 
-Download Savant3 at http://phpsavant.com/download. Extract the archive download into the directory `/vendor` making sure there is `/vendor/Savant/Savant3.php`.
+Download [Savant3](https://github.com/saltybeagle/Savant3). Extract the archive download into the directory `/vendor` making sure there is `/vendor/Savant/Savant3.php`.
 
 ## Auto-load Savant
 
@@ -30,7 +30,7 @@ It should be defined in `/inc/site.config.php` or `/app/inc/site.config.php`.
     
 ## Controller Logic
 
-Assuming that you have a page http://www.example.com/books and you could have a directory `/app/books/` and the file `/app/books/index.php` which is the business logic script. It creates or accesses data, manipulates the data, and then sends the data to the template. You could also have `/app/books/query.php` to be included in `/app/books/index.php`.
+Assuming that you have a page `http://www.example.com/books` and you could have a directory `/app/books/` and the file `/app/books/index.php` which is the business logic script. It creates or accesses data, manipulates the data, and then sends the data to the template. You could also have `/app/books/query.php` to be included in `/app/books/index.php`.
 
 
     <?php
