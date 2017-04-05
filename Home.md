@@ -18,6 +18,7 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
 
 - [Downloads](http://www.phplucidframe.com/downloads)
 - Release Notes
+  - [Release 1.17.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.17.0)
   - [Release 1.16.1](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.16.1)
   - [Release 1.16.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.16.0)
   - [Release 1.15.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-1.15.0)
