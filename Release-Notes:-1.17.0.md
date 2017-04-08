@@ -3,8 +3,8 @@
 Download at http://www.phplucidframe.com/downloads
 ## What's New in Release 1.17.0
 
-* Add a new command `php lucidframe schema:diff [db]`. Check the doc section "Managing Schema Changes".
-* Add a new command `php lucidframe schema:update [db]`. Check the doc section "Managing Schema Changes".
+* Add a new command `php lucidframe schema:diff [db]`. Check [Managing Schema Changes](http://phplucidframe.readthedocs.io/en/latest/schema-manager.html#managing-schema-changes).
+* Add a new command `php lucidframe schema:update [db]`. Check [Managing Schema Changes](http://phplucidframe.readthedocs.io/en/latest/schema-manager.html#managing-schema-changes).
 * Add `--backup` option for the `schema:built` command.
 * Add a function `db_table()` to get full table name with prefix. No more `db_prefix()` call.
 * Add db transaction and rollback functions in db helper.
