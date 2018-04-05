@@ -9,7 +9,7 @@ Download at http://www.phplucidframe.com/downloads
 
 ## Updates and fixes in Release 1.19.0
 
+* Update ConsoleTable 1.2.1
 * Update `composer.json` to remove an extra trailing comma
 * Add `ext-mbstring` as a dependency
 * Add more bot strings
-* Update ConsoleTable 1.2.1
