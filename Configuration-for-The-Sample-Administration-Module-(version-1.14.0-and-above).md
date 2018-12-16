@@ -91,7 +91,7 @@ Here is the configuration needed:
     
 You could also set `'lc-admin' => 'admin'`, then you can access http://localhost/phplucidframe/lc-admin.
 
-## 4. Configure Prerequisites for the Auth Module
+## 6. Configure Prerequisites for the Auth Module
 
 You must configure `$lc_auth` in `/inc/config.php` or `/inc/site.config.php`, but the recommended way is to copy `$lc_auth` from `/inc/config.php` to `/inc/site.config.php` and then configure in `site.config.php`.
 
