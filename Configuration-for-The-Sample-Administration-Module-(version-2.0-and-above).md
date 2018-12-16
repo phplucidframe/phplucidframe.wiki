@@ -4,7 +4,7 @@
 
 PHPLucidFrame provides a sample administration module to try out and to check the code sample for scaffolding purpose. There are a few steps you have to do before try out:
 
-1. Download boilerplate code
+1. Download Boilerplate Code
 2. Create a New Database
 3. Configure Database Setting
 4. Import the Database
@@ -12,7 +12,7 @@ PHPLucidFrame provides a sample administration module to try out and to check th
 6. Configuration of Sub-directory for additional site root and namespace
 7. Configure Prerequisites for the Auth Module
 
-## 1. Download boilerplate code
+## 1. Download Boilerplate Code
 
 - [Download the boilerplate code](https://github.com/phplucidframe/admin-boilerplate/archive/master.zip) and extract it.
 - Change the directory name to `admin`
