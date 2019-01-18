@@ -32,9 +32,9 @@ Let's say, the db namespace is `sample`, add this in `/inc/parameters/developmen
             'engine'    => 'mysql',
             'host'      => 'localhost',
             'port'      => '',
-            'database'  => 'lucid_sample',
-            'username'  => 'root',
-            'password'  => 'root',
+            'database'  => 'your_db_name',
+            'username'  => 'your_db_username',
+            'password'  => 'your_db_pwd',
             'prefix'    => '',
             'collation' => 'utf8_general_ci'
         ),
