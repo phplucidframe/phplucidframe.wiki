@@ -3,8 +3,8 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
 - [Main README](https://github.com/phplucidframe/phplucidframe/blob/master/README.md) -- please read this first.
 - Online resources
   - [Homepage](http://www.phplucidframe.com)
-  - [Documentation](http://www.phplucidframe.com/cookbook)
-  - [API](http://www.phplucidframe.com/api)
+  - [Documentation](http://www.phplucidframe.com/#documentation)
+  - [API](http://www.phplucidframe.com/#api)
   - [StackOverflow](http://stackoverflow.com/questions/tagged/phplucidframe)
   - [Forum](http://groups.google.com/group/phplucidframe)
   - [Gitter.im](https://gitter.im/cithukyaw/LucidFrame)
