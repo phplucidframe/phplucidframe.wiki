@@ -36,7 +36,7 @@ This document describes generally how to update/upgrade your LucidFrame site fro
    * `config.default.php` (**>=1.1.0-rc**)
    * `lc.inc`
    * `README.txt`
-   * `site.config.default.php` (**>=1.1.0-rc**)  
+   * `site.config.default.php` (**>=1.1.0-rc and <=2.0.0**)  
 
    Keep the other files such as `.secret` (or `security.salt` in **<=1.1.0 beta**), `config.php`, `site.config.php` and any custom files you added in the `inc` directory.  
 
@@ -58,7 +58,7 @@ This document describes generally how to update/upgrade your LucidFrame site fro
    * `js`
 11. Re-apply any modifications to files such as `.htaccess` or `robots.txt`.
 12. Compare the changes of `/inc/config.default.php` (or `inc/config.php` in **<=1.1.0 beta**) from the previous version. If there is any changes, apply them to your `/inc/config.php`. You can also use an external diff tool such as [WinMerge](http://winmerge.org/), [KDiff3](http://kdiff3.sourceforge.net/), etc.
-13. Compare the changes of `/inc/site.config.default.php` (or `inc/site.config.php` in **<=1.1.0 beta**) from the previous version. If there is any changes, apply them to your `/inc/site.config.php`.
+13. Compare the changes of `/inc/site.config.default.php` (or `inc/site.config.php` in **<=1.1.0 beta**) from the previous version. If there is any changes, apply them to your `/inc/site.config.php`. This file is removed on 2.1.0.
 14. Compare the changes of `/inc/tpl/head.php` (or `inc/head.php` in **<=1.0.0**) from the previous version. If there is any changes, apply them to your `/app/inc/tpl/head.php` (or `/app/inc/head.php` in **<=1.0.0**).
 15. If you used and updated the original install `/css/base.css`, compare the changes of `/css/base.css` from the previous version and if there is any changes, apply them to your `/css/base.css`.
 
