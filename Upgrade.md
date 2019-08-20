@@ -66,7 +66,6 @@ This document describes generally how to update/upgrade your LucidFrame site fro
 
 You can compare the changes across the release versions by going to `https://github.com/phplucidframe/phplucidframe/compare/{from-version}...{to-version}`, for example, if you are comparing the changes between v1.10.0 and v1.11.0, you should go to https://github.com/phplucidframe/phplucidframe/compare/v1.10.0...v1.11.0 and check the "File changed"  tab.
 
----------------------------
 ## Download
 
 Download at http://phplucidframe.github.io/downloads
