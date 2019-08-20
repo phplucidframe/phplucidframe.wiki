@@ -1,5 +1,5 @@
 ***
-*This is only valid for the version >= 2.0*
+*This is only valid for the version 2.0 only*
 ***
 
 PHPLucidFrame provides a sample administration module to try out and to check the code sample for scaffolding purpose. There are a few steps you have to do before try out:
