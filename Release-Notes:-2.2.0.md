@@ -4,7 +4,7 @@ Download at http://www.phplucidframe.com/downloads
 
 ## What's New in Release 2.2
 
-* Allow console command definition as class. You can now implement your own console command in two ways - callback function or a class.
+* Allow console command definition as class. You can now implement your own console command in two ways - a callback function or a class.
 
 ## Updates and fixes in Release 2.2.0
 
