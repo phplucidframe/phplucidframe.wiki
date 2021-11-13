@@ -127,3 +127,4 @@ Download at http://www.phplucidframe.com/downloads
 * Render 40* page directly without redirecting
 * Remove the config `$lc_nullFill` usages
 * Fix naming convention for asset version config
+* ConsoleTable: Fill up the header columns to max row column count
