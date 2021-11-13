@@ -78,13 +78,13 @@ Download at http://www.phplucidframe.com/downloads
 * Replace special chars with underscores for query placeholders
 * Fix base css styles for responsive and other miscellaneous fixes
 * Add boostrap alert classes to message block
-* Fix PHP 7.3 warning: "continue" targeting switch is equivalent to "break" (#3)
+* Fix PHP 7.3 warning: `continue` targeting switch is equivalent to "break" ([#3](https://github.com/phplucidframe/phplucidframe/issues/3))
 * Change database table and field name convention
-* Move head.php to app/inc/tpl
+* Move `head.php` to `/app/inc/tpl`
 * Disable translation by default if not multilingual site
 * Fix AsyncFileUploader bug
 * Disable translation by default when only one language is defined
-* Fix schema:update command for line break parsing on sql statement
+* Fix `schema:update` command for line break parsing on sql statement
 * Add `FOREIGN_KEY_CHECKS` in sqlc version file
 * Return empty if given time is empty in _ftimeAgo() helper
 * Add default data attribute for form dialog edit
