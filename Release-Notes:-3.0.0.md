@@ -5,91 +5,99 @@ Download at http://www.phplucidframe.com/downloads
 ## What's New in Release 3.0
 
 * Implement PDO integration in replacement of mysqli
-* Enable layout mode (`$lc_layoutMode`) by default
-* Remove global DB initialization and add to app scope available via `_app('db')`
-* A new utility helper `_baseUrlWithProtocol()` to get base URL with protocol
-* `$lc_assetVersion` in config
-* Add an option to AsynFileUploader for ability to upload file as original file name
-* Allow constants to define in `/inc/constants.php`
-* Allow `route.config.php` and `constants.php` in app and sub-sites
-* Include ssl configuration `$lc_ssl` which is configurable in /inc/parameter/{env}.php
-* Add more db helpers - `db_save()`, `db_find()` and `db_findOrFail()`
-* Add `db_findWithPager()` helper for simple pagination queries
-* Upgrade to jquery 3.5.1 and jquery ui 1.12.1
 * Add a new validation rule `unique`
-* Replace `$lc_nullFill` with an overridable function `_nullFill()` in utility helper
-* Add `_entity()` helper to create a new empty stdClass with properties mapping to the field names
-* Pager saves the last page no in session and available from `session_set('lc_last_page')`
-* Add global View object to manage view and layout rendering and available via `_app('view')`
-* Remove `$_auth` global object and move it to App scope available via `_app('auth')`
-* Add a new utility method `_isHttpPost()` to check if HTTP request is a POST request
-* Add `except` parameter to `route_start()` helper to check array of URI strings to be excluded
+* Enable layout mode (`$lc_layoutMode`) by default
+* Add global [View](https://phplucidframe.readthedocs.io/en/latest/the-view.html) object to manage view and layout rendering; it is available via `_app('view')`
+* Ability to include [block view (nested view)]((https://phplucidframe.readthedocs.io/en/latest/the-view.html#nested-views)) - `_app('view')->block('filename')`
+* Ability to include head styles using `_app('view')->headStyle()` and head scripts using `_app('view')->headScript()` in view and layout. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/the-view.html#stylesheets-scripts-in-head)
+* Make the connected database object is available via `_app('db')`
+* Make page title accessible via `_app('title')` and assignable such as `_app('title', 'Example title')`
+* Add an option `setUploadAsOriginalFileName(true)` to `AsynFileUploader` for ability to upload file as original file name
+* Remove `$_auth` global object and make it available via `_app('auth')`
 * Add token to session object
-* Add explicit soft delete argument to `db_delete()` and `db_delete_multi()`
-* Make `$lc_baseDir` available in js by LC.vars.baseDir
-* Allow to add a callback function for Pager `display()` to customize pagination html
 * Make `index.php` optional when there is `view.php` in a directory
-* Add new class `lc-form-input` for form input elements
-* Create `LC.List` object to make list request, create/edit dialog and delete confirm dialog
-* Add optional `params` to ajax list request
-* Add `deleteCallback` option to ajax list init
-* Add js dependent updater `LC.DependentUpdater` in order to change another select dropdown upon on select dropdown change
-* Add a new js function `LC.Page.elementGroup.add()` to allow dynamic elements to add on the from
-* Allow multiple arguments for the helper function `route_contain()`
-* Add page title to app scope to be accessible via _app('title') and assignable such as `_app('title', 'Example title')`
-* Allow to return current date/time from the datetime utility functions - `_fdate()` and `_fdatetime()`
-* Add spinner animation css with `.spinner` class
-* Add style to hide spinner for number inputs
-* Ability to include block view
-* Pager: add `className` property and set `htmlTag` without lt/gt char
-* Pager: change `pager` class to `lc-pager`
-* Pager: add `/app/pager_helpers` including pager display callback for bootstrap pagination `pager_bootstrap()`
-* Add `throbber` flag to list request js function so that it can be off for each request
-* Base CSS: add button red class
-* Replace `_addvar()` with `_addJsVar()`; `_addvar()` is deprecated now
-* Ability to add head styles using `_app('view')->headStyle()` and head scripts using `_app('view')->headScript()` in view and layout
 * Add a new option `entity` (a comma-separated list of entity names) to `db:seed` command, e.g., `php lucidframe db:seed --entity="posts,tags"`
-* Allow to update URL for ajax list js helper
-* Add `createCallback` option for ajax list js helper
-* Allow default value as second argument for `_env()` helper
-* Add `$forceJson` as third argument to `form_respond()` helper
-* Add a new utility function `_en2myNum()` to convert English number to Myanmar number
-* QueryBuilder: use the keywords `$and`, `$or`, `$not` for AND, OR, NOT clauses
-* Add auth helper `auth_roles()` to check if the authenticated user has the specific user roles
-* Add `db_raw()` function for db raw expression support
-* Add a convenience method `_cfgOption($name, $key)` to get the value of the array config variable by its key
+* Use the keywords `$and`, `$or`, `$not` for AND, OR, NOT clauses for QueryBuilder
 * Add `apigen `to composer as dev package
-* Add a new route utility method - `route_except()` to check if the current route URI is in the given exception list
 * Add `on()` method to middleware for route registration
 * Add third-party directory for autoloader
-* Add default value `env` to the helper `_p()` parameter; when calling `_p()` without argument, it will return the current environment name
-* Change `_get($name = null)` and `_post($name = null)` to accept name parameter
 * Change logic for autoload helpers by priority - (1) lib, (2) app, (3) sub-sites
-* Add scope parameter to `_autoloadDir($dir, $scope = '')`
+* Helper changes
+  * Add a new helper `_app($name, $value = null)`; the `$name` parameter accepts four values. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null)
+  * Add new utility helper `_baseUrlWithProtocol()` to get base URL with protocol
+  * Add new utility helper `_entity()` to create a new empty stdClass with properties mapping to the field names
+  * Add a new utility method `_isHttpPost()` to check if HTTP request is a POST request
+  * Add a new utility function `_en2myNum()` to convert English number to Myanmar number
+  * Add a new utility function `_nullFill($value)` to replace `$lc_nullFill`
+  * Add a convenience method `_cfgOption($name, $key)` to get the value of the array config variable by its key
+  * Add a new route utility method - `route_except()` to check if the current route URI is in the given exception list
+  * Add new db helpers - `db_save()`, `db_find()` and `db_findOrFail()`
+  * Add `db_findWithPager()` helper for simple pagination queries
+  * Add `db_raw()` function for db raw expression support
+  * Add auth helper `auth_roles()` to check if the authenticated user has the specific user roles
+  * Replace `_addvar()` with `_addJsVar()`; `_addvar()` is deprecated now
+  * Allow return current date/time from the date/time utility functions - `_fdate()` and `_fdatetime()` when no argument is passed; return empty string when the empty value is passed
+  * Allow default value as second argument for `_env()` helper
+  * Add `$forceJson` as third argument to `form_respond()` helper
+  * Add default value `env` to the helper `_p()` parameter; when calling `_p()` without argument, it will return the current environment name
+  * Change `_get($name = null)` and `_post($name = null)` to accept name parameter
+  * Add scope parameter to `_autoloadDir($dir, $scope = '')`
+  * Add explicit soft delete argument to `db_delete()` and `db_delete_multi()`
+  * Allow multiple arguments for the route helper function `route_contain()`
+  * Add `except` parameter to `route_start($uri, array $except = array())` helper to check array of URI strings to be excluded
+  * Fix `_js()`, `_css()` and `_img()` helpers for path processing: `_css('jquery-ui')` changed to `_css('jquery.ui')` and `_js('jquery-ui')` changed to `_js('jquery.ui')`
+  * Return empty if given time is empty in `_ftimeAgo($time, $format = 'M j Y')` helper
+  * Return URI without query string from `_rr()`
+* Configuration changes
+  * New config `$lc_assetVersion` in config
+  * Allow constants to define in `/inc/constants.php`
+  * Allow `route.config.php` and `constants.php` in app and sub-sites
+  * Include ssl configuration `$lc_ssl` which is configurable in /inc/parameter/{env}.php
+* Pager changes
+  * Add `className` property and set `htmlTag` without lt/gt char
+  * Change `pager` class to `lc-pager`
+  * Add `/app/pager_helpers` including pager display callback for bootstrap pagination `pager_bootstrap()`
+  * Allow to add a callback function for Pager `display()` to customize pagination html
+  * Pager saves the last page no in session and available from `session_set('lc_last_page')`
+* JS changes
+  * Upgrade to jquery 3.5.1 and jquery ui 1.12.1
+  * Make `$lc_baseDir` available in js by `LC.vars.baseDir`
+  * Create `LC.List` object to make list request, create/edit dialog and delete confirm dialog
+  * Add optional `params` to ajax list request
+  * Add `deleteCallback` option to ajax list init
+  * Add js dependent updater `LC.DependentUpdater` in order to change another select dropdown upon on select dropdown change
+  * Add a new js function `LC.Page.elementGroup.add()` to allow dynamic elements to add on the form
+  * Allow update URL for ajax list js helper
+  * Add `createCallback` option for ajax list js helper
+  * Add `throbber` flag to list request js function so that it can be off for each request
+* Base CSS Changes
+  * Add new class `lc-form-input` for form input elements
+  * Add `.red` class for button
+  * Add spinner animation css with `.spinner` class
+  * Add style to hide spinner for number inputs
+  * Add boostrap alert classes to message block
+  * Change warning box border color
 
 ## Updates and fixes in Release 3.0.0
 
 * Change default database collation and charset to `utf8mb4`
 * Change S_PREFIX to ``__LC__``
+* Fix PHP 7.3 warning: `continue` targeting switch is equivalent to "break" ([#3](https://github.com/phplucidframe/phplucidframe/issues/3))
+* Disable translation by default if not multilingual site
+* Disable translation by default when only one language is defined
+* Render 40* page directly without redirecting
 * Remove `inc` schema extension for backward compatibility
 * Remove backward compatibility `engine` from db config (use `driver` instead)
 * Fix exception handler
 * Fix query for duplicate username check validation
 * Replace special chars with underscores for query placeholders
 * Fix base css styles for responsive and other miscellaneous fixes
-* Add boostrap alert classes to message block
-* Fix PHP 7.3 warning: `continue` targeting switch is equivalent to "break" ([#3](https://github.com/phplucidframe/phplucidframe/issues/3))
 * Change database table and field name convention
-* Move `head.php` to `/app/inc/tpl`
-* Disable translation by default if not multilingual site
 * Fix AsyncFileUploader bug
-* Disable translation by default when only one language is defined
 * Fix `schema:update` command for line break parsing on sql statement
 * Add `FOREIGN_KEY_CHECKS` in sqlc version file
-* Return empty if given time is empty in _ftimeAgo() helper
 * Add default data attribute for form dialog edit
 * Make page loading message center from js instead of css
-* Fix `_js()`, `_css()` and `_img()` helpers for path processing: `_css('jquery-ui')` changed to `_css('jquery.ui')` and `_js('jquery-ui')` changed to `_js('jquery.ui')`
 * Change to semi-colon for schema sql statement parsing
 * Fix file name detect logic in Seeder
 * Add sample auth middleware
@@ -99,32 +107,27 @@ Download at http://www.phplucidframe.com/downloads
 * Add more text inputs on keypress enter detection for form submit
 * Bind bootstrap tooltip only for the list container
 * Add return type for `db_save()`, `db_update()` and `db_insert()`
-* Return empty string or null from datetime functions when the value is empty
-* Add example entity file
+* Add example entity file `/app/entity/post.php`
 * Make sure foreign key check working for every SQL batch execute
 * Remove autofocus in form from js
 * Fix recursive utility helpers include
-* Base CSS: change warning box border color
 * QueryBuilder: Fix select statement clause ordering
 * Skip route matching for CLI commands
 * Fix Router for route matching and request methods check
-* Return current date/time from `_fdate()` and `_fdatetime()` when there is no argument given
 * Add null check in `db_update()`
-* Return URI without query string from `_rr()`
 * Typecast to array if object is given to the global `LC.vars`
 * Fix `eval` usage in ajax request helper
 * Add `upd_` prefix to placeholders in update query to avoid conflict from condition placeholders
 * Fix QueryBuilder placeholder manipulation for condition IN case
 * Make array mandatory validation working correctly
 * Truncate and foreign key check off for db seeding
-* Fix 1:1 relationship generation in SchemaManager
+* Fix `1:1` relationship generation in SchemaManager
 * Fix auto placeholder naming for IN operator
 * Change `lc.inc` to `php` extension
 * Move `_arg()` to security helper
 * Fix `_get()` and `_post()` for two-dimensional array inputs
 * Include `lc_namespace` parameter from AsynFileUploader to know where it is invoked from
 * Change hook name parameter in AsynFileUploader
-* Render 40* page directly without redirecting
 * Remove the config `$lc_nullFill` usages
 * Fix naming convention for asset version config
 * ConsoleTable: Fill up the header columns to max row column count
