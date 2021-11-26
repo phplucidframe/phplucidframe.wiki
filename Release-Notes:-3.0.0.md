@@ -10,18 +10,19 @@ Download at http://www.phplucidframe.com/downloads
 * Add global [View](https://phplucidframe.readthedocs.io/en/latest/the-view.html) object to manage view and layout rendering; it is available via `_app('view')`
 * Ability to include [block view (nested view)]((https://phplucidframe.readthedocs.io/en/latest/the-view.html#nested-views)) - `_app('view')->block('filename')`
 * Ability to include head styles using `_app('view')->headStyle()` and head scripts using `_app('view')->headScript()` in view and layout. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/the-view.html#stylesheets-scripts-in-head)
+* Make `index.php` optional when there is `view.php` in a directory
 * Make the connected database object is available via `_app('db')`
 * Make page title accessible via `_app('title')` and assignable such as `_app('title', 'Example title')`
 * Add an option `setUploadAsOriginalFileName(true)` to `AsynFileUploader` for ability to upload file as original file name
 * Remove `$_auth` global object and make it available via `_app('auth')`
-* Add token to session object
-* Make `index.php` optional when there is `view.php` in a directory
+* Add `token` property to the session object accessible via `_app('auth')->token`
 * Add a new option `entity` (a comma-separated list of entity names) to `db:seed` command, e.g., `php lucidframe db:seed --entity="posts,tags"`
 * Use the keywords `$and`, `$or`, `$not` for AND, OR, NOT clauses for QueryBuilder
 * Add `apigen `to composer as dev package
 * Add `on()` method to middleware for route registration
 * Add third-party directory for autoloader
 * Change logic for autoload helpers by priority - (1) lib, (2) app, (3) sub-sites
+* Change `$lc_auth` structure with `$lc_auth['permissions']` (`$lc_auth['block']` removed) in `/inc/config.php`
 * Helper changes
   * Add a new helper `_app($name, $value = null)`; the `$name` parameter accepts four values. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null)
   * Add new utility helper `_baseUrlWithProtocol()` to get base URL with protocol
@@ -73,9 +74,9 @@ Download at http://www.phplucidframe.com/downloads
 * Base CSS Changes
   * Add new class `lc-form-input` for form input elements
   * Add `.red` class for button
-  * Add spinner animation css with `.spinner` class
+  * Add spinner animation CSS with `.spinner` class
   * Add style to hide spinner for number inputs
-  * Add boostrap alert classes to message block
+  * Add bootstrap alert classes to message block
   * Change warning box border color
 
 ## Updates and fixes in Release 3.0.0
@@ -93,12 +94,12 @@ Download at http://www.phplucidframe.com/downloads
 * Replace special chars with underscores for query placeholders
 * Fix base css styles for responsive and other miscellaneous fixes
 * Change database table and field name convention
-* Fix AsyncFileUploader bug
+* Fix `AsyncFileUploader` bug
 * Fix `schema:update` command for line break parsing on sql statement
-* Add `FOREIGN_KEY_CHECKS` in sqlc version file
+* Add `FOREIGN_KEY_CHECKS` in `sqlc` version file
 * Add default data attribute for form dialog edit
 * Make page loading message center from js instead of css
-* Change to semi-colon for schema sql statement parsing
+* Change to semi-colon for schema SQL statement parsing
 * Fix file name detect logic in Seeder
 * Add sample auth middleware
 * Fix clear value bug on form clear
@@ -131,3 +132,4 @@ Download at http://www.phplucidframe.com/downloads
 * Remove the config `$lc_nullFill` usages
 * Fix naming convention for asset version config
 * ConsoleTable: Fill up the header columns to max row column count
+* Change default config date format `d-m-Y` to `d/m/Y`
