@@ -6,7 +6,7 @@ Welcome to the PHPLucidFrame wiki! Here are some resources to help you get start
   - [Documentation](http://www.phplucidframe.com/#documentation)
   - [API](http://www.phplucidframe.com/#api)
   - [StackOverflow](http://stackoverflow.com/questions/tagged/phplucidframe)
-  - [Slack](http://bit.ly/lcslack)
+  - [Slack](https://join.slack.com/t/phplucidframe/shared_invite/zt-6nkbc2dc-yXtlDXgSHNVW6brl~i4GUA)
   - [Forum](http://groups.google.com/group/phplucidframe)
   - [Facebook](http://fb.com/lucidframe.myanmar)
   - [Twitter - @phplucidframe](http://twitter.com/phplucidframe)
