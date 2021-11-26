@@ -1,0 +1,112 @@
+***
+*This is only valid for PHPLucidFrame version >= 3.0*
+***
+
+PHPLucidFrame provides a sample administration module to try out and to check the code sample for scaffolding purpose. There are a few steps you have to do before try out:
+
+1. Download Boilerplate Code
+2. Create a New Database
+3. Configure Database Setting
+4. Import the Database
+5. Import the Sample Data
+6. Configure Prerequisites for the Auth Module
+7. Configuration of Sub-directory for additional site root and namespace (optional)
+
+## 1. Download Boilerplate Code
+
+- [Download the boilerplate code 3.0](https://github.com/phplucidframe/admin-boilerplate/archive/v3.0.0.zip) and extract it.
+- Change the directory name to `admin`
+- Put it into your phplucidframe project `app` directory, so it should be `/YourProjectName/app/admin`
+
+## 2. Create a New Database
+
+Create a new database `lucid_sample`.
+  
+
+## 3. Configure Database Setting
+
+Let's say, the db namespace is `sample`, add this in `/inc/parameters/development.php` for `db`:
+
+		// ...
+        'sample' => array(
+            'driver'    => 'mysql',
+            'host'      => 'localhost',
+            'port'      => '',
+            'database'  => 'your_db_name',
+            'username'  => 'your_db_username',
+            'password'  => 'your_db_password',
+            'prefix'    => '',
+            'charset'   => 'utf8mb4',
+            'collation' => 'utf8mb4_unicode_ci',
+            'engine'    => 'InnoDB',
+        ),
+
+Change the default db source to `sample`.
+
+	# $lc_defaultDbSource: The default database connection
+	$lc_defaultDbSource = 'sample'; 
+
+**Note:** 
+
+As this is an example, we are using another new namespace `sample`. For real project, you can use the `default` namespace without adding a new one.   
+
+## 4. Import the Database
+
+Since PHPLucidFrame provides `/db/schema.sample.php`, open your command line or terminal based on the project root and run the following command to import the database structure:
+
+	php lucidframe schema:load
+
+## 5. Import the Sample Data
+
+PHPLucidFrame also provides a set of sample data in `/db/seed/sample/`. Import them by running the command:
+
+	php lucidframe db:seed
+
+## 6. Configure Prerequisites for the Auth Module
+
+You have to configure `$lc_auth` in `/inc/config.php`. According to the sample data provided, the configuration could be as below:
+
+    # $lc_auth: configuration for the user authentication
+    $lc_auth = array(
+        'table' => 'user', // table name, for example, user
+        'fields' => array(
+            'id'    => 'id',  // PK field name, for example, user_id
+            'role'  => 'role'   // User role field name, for example, user_role
+        ),
+        'permissions'  => array(
+            // permissions allowed
+            // role name => array of permission names
+            // For example,
+            // 'admin' => array('post-list', 'post-add', 'post-edit', 'post-delete'),
+            // 'editor' => array('post-list', 'post-add', 'post-edit') // editor is not allowed for post deletion
+        ),
+    );
+
+## 6. Configuration of Sub-directory for additional site root and namespace (optional)
+
+By default, you can see this default configuration in `/inc/config.php`.
+
+    $lc_sites = array(
+        /* 'virtual_folder_name (namespace)'  => 'path/to/physical_folder_name_directly_under_app_directory' */
+        'admin' => 'admin'
+    ); 
+
+This will make admin panel accessible at `http://localhost/phplucidframe/admin` or `http://localhost/YourProjectName/admin`. It considers the directory `/app/admin` as an additional site root and namespace. It lets PHPLucidFrame know to include the files in the following directories without specifying the directory name "/admin" explicitly in every include:
+
+ *   `/app/admin/assets/css`
+ *   `/app/admin/assets/js`
+ *   `/app/admin/helpers`
+ *   `/app/admin/inc`
+
+For example, `_css('base.css')` will look for `/app/admin/assets/css/base.css` while you are in the directory `admin` and it will look for `/assets/css/base.css` while you are in the site root. 
+
+**Note:** 
+
+If you want to make your admin path secret, let's say you want to access like `http://localhost/phplucidframe/lcadm`. 
+You can change the settings as below:
+- `'lcadm' => 'admin'` for `$lc_sites` in `/inc/config.php`
+- `$lc_baseDir = 'lcadm';` in `/app/admin/inc/site.config.php`;
+
+-----------------------
+
+That's all! You can browse and run `http://localhost/phplucidframe/admin` or `http://localhost/YourProjectName/admin`. The default sample admin username is `admin` and check the default password in the file `/db/seed/sample/user.php`
