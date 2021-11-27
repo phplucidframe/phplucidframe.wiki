@@ -13,6 +13,8 @@ Download at http://www.phplucidframe.com/downloads
 * Make `index.php` optional when there is `view.php` in a directory
 * Make the connected database object is available via `_app('db')`
 * Make page title accessible via `_app('title')` and assignable such as `_app('title', 'Example title')`
+* Change `$lc_auth` structure with `$lc_auth['permissions']` (`$lc_auth['block']` removed) in `/inc/config.php`
+* Replace `auth_access($perm)` with `auth_can($perm)`
 * Add an option `setUploadAsOriginalFileName(true)` to `AsynFileUploader` for ability to upload file as original file name
 * Remove `$_auth` global object and make it available via `_app('auth')`
 * Add `token` property to the session object accessible via `_app('auth')->token`
@@ -22,7 +24,6 @@ Download at http://www.phplucidframe.com/downloads
 * Add `on()` method to middleware for route registration
 * Add third-party directory for autoloader
 * Change logic for autoload helpers by priority - (1) lib, (2) app, (3) sub-sites
-* Change `$lc_auth` structure with `$lc_auth['permissions']` (`$lc_auth['block']` removed) in `/inc/config.php`
 * Helper changes
   * Add a new helper `_app($name, $value = null)`; the `$name` parameter accepts four values. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null)
   * Add new utility helper `_baseUrlWithProtocol()` to get base URL with protocol
