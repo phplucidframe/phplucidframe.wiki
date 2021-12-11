@@ -6,32 +6,32 @@ Download at http://www.phplucidframe.com/downloads
 
 * Implement PDO integration in replacement of mysqli
 * Add a new validation rule `unique`
-* Enable layout mode (`$lc_layoutMode`) by default
-* Add global [View](https://phplucidframe.readthedocs.io/en/latest/the-view.html) object to manage view and layout rendering; it is available via `_app('view')`
+* Enable [layout mode](https://phplucidframe.readthedocs.io/en/latest/application-structure.html#layout-mode) (`$lc_layoutMode`) by default
+* Add global [View](https://phplucidframe.readthedocs.io/en/latest/the-view.html) object to manage view and layout rendering; it is available via [`_app('view')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null).
 * Ability to include [block view (nested view)]((https://phplucidframe.readthedocs.io/en/latest/the-view.html#nested-views)) - `_app('view')->block('filename')`
-* Ability to include head styles using `_app('view')->headStyle()` and head scripts using `_app('view')->headScript()` in view and layout. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/the-view.html#stylesheets-scripts-in-head)
-* Make `index.php` optional when there is `view.php` in a directory
-* Make the connected database object is available via `_app('db')`
-* Make page title accessible via `_app('title')` and assignable such as `_app('title', 'Example title')`
-* Change `$lc_auth` structure with `$lc_auth['permissions']` (`$lc_auth['block']` removed) in `/inc/config.php`
-* Replace `auth_access($perm)` with `auth_can($perm)`
+* Ability to include head styles using `_app('view')->headStyle()` and head scripts using `_app('view')->headScript()` in view and layout. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/the-view.html#stylesheets-scripts-in-head).
+* Make `index.php` optional when there is `view.php` in a directory. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/application-structure.html#page-structure).
+* Make the connected database object is available via [`_app('db')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null).
+* Make page title accessible via [`_app('title')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null) and assignable such as `_app('title', 'Example title')`
+* Change `$lc_auth` structure with `$lc_auth['permissions']` (`$lc_auth['block']` removed) in `/inc/config.php`. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/authentication-and-authorization.html).
+* Replace `auth_access($perm)` with [`auth_can($perm)`](https://phplucidframe.readthedocs.io/en/latest/authentication-and-authorization.html#access-control-with-permissions-and-user-roles).
 * Add an option `setUploadAsOriginalFileName(true)` to `AsynFileUploader` for ability to upload file as original file name
 * Remove `$_auth` global object and make it available via `_app('auth')`
 * Add `token` property to the session object accessible via `_app('auth')->token`
 * Add a new option `entity` (a comma-separated list of entity names) to `db:seed` command, e.g., `php lucidframe db:seed --entity="posts,tags"`
-* Use the keywords `$and`, `$or`, `$not` for AND, OR, NOT clauses for QueryBuilder
+* Use the keywords `$and`, `$or`, `$not` for [AND, OR, NOT clauses for QueryBuilder](https://phplucidframe.readthedocs.io/en/latest/query-builder.html#complex-condition-using-and-or).
 * Add `apigen `to composer as dev package
-* Add `on()` method to middleware for route registration
-* Add third-party directory for autoloader
+* Add `on()` method to middleware for route registration. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/middleware.html#assigning-middleware-to-routes).
+* Add [third-party directory for autoloader](https://phplucidframe.readthedocs.io/en/latest/auto-loading-libraries.html#custom-autoloader).
 * Change logic for autoload helpers by priority - (1) lib, (2) app, (3) sub-sites
 * Helper changes
-  * Add a new helper `_app($name, $value = null)`; the `$name` parameter accepts four values. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null)
+  * Add a new helper [`_app($name, $value = null)`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null); the `$name` parameter accepts four values.
   * Add new utility helper `_baseUrlWithProtocol()` to get base URL with protocol
-  * Add new utility helper `_entity()` to create a new empty stdClass with properties mapping to the field names
+  * Add new utility helper [`_entity()`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#entity-table-dbnamespace-null) to create a new empty stdClass with properties mapping to the field names
   * Add a new utility method `_isHttpPost()` to check if HTTP request is a POST request
   * Add a new utility function `_en2myNum()` to convert English number to Myanmar number
   * Add a new utility function `_nullFill($value)` to replace `$lc_nullFill`
-  * Add a convenience method `_cfgOption($name, $key)` to get the value of the array config variable by its key
+  * Add a convenience method [`_cfgOption($name, $key)`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#cfgoption-name-key) to get the value of the array config variable by its key
   * Add a new route utility method - `route_except()` to check if the current route URI is in the given exception list
   * Add new db helpers - `db_save()`, `db_find()` and `db_findOrFail()`
   * Add `db_findWithPager()` helper for simple pagination queries
@@ -39,7 +39,7 @@ Download at http://www.phplucidframe.com/downloads
   * Add auth helper `auth_roles()` to check if the authenticated user has the specific user roles
   * Replace `_addvar()` with `_addJsVar()`; `_addvar()` is deprecated now
   * Allow return current date/time from the date/time utility functions - `_fdate()` and `_fdatetime()` when no argument is passed; return empty string when the empty value is passed
-  * Allow default value as second argument for `_env()` helper
+  * Allow default value as second argument for [`_env()`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#env-name-default) helper
   * Add `$forceJson` as third argument to `form_respond()` helper
   * Add default value `env` to the helper `_p()` parameter; when calling `_p()` without argument, it will return the current environment name
   * Change `_get($name = null)` and `_post($name = null)` to accept name parameter
@@ -53,8 +53,8 @@ Download at http://www.phplucidframe.com/downloads
 * Configuration changes
   * New config `$lc_assetVersion` in config
   * Allow constants to define in `/inc/constants.php`
-  * Allow `route.config.php` and `constants.php` in app and sub-sites
-  * Include ssl configuration `$lc_ssl` which is configurable in `/inc/parameter/{env}.php`
+  * Allow `route.config.php` and `constants.php` in app and sub-sites. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/configuration-and-parameters.html).
+  * Include SSL configuration `$lc_ssl` which is configurable in `/inc/parameter/{env}.php`
 * Pager changes
   * Add `className` property and set `htmlTag` without lt/gt char
   * Change `pager` class to `lc-pager`
@@ -67,7 +67,7 @@ Download at http://www.phplucidframe.com/downloads
   * Create `LC.List` object to make list request, create/edit dialog and delete confirm dialog
   * Add optional `params` to ajax list request
   * Add `deleteCallback` option to ajax list init
-  * Add js dependent updater `LC.DependentUpdater` in order to change another select dropdown upon on select dropdown change
+  * Add js dependent updater [`LC.DependentUpdater`](https://phplucidframe.readthedocs.io/en/latest/ajax-and-javascript-api.html#lc-dependentupdater) in order to change another select dropdown upon on select dropdown change
   * Add a new js function `LC.Page.elementGroup.add()` to allow dynamic elements to add on the form
   * Allow update URL for ajax list js helper
   * Add `createCallback` option for ajax list js helper
@@ -85,6 +85,7 @@ Download at http://www.phplucidframe.com/downloads
 * Change default database collation and charset to `utf8mb4`
 * Change `S_PREFIX` to ``__LC__``
 * Fix PHP 7.3 warning: `continue` targeting switch is equivalent to "break" ([#3](https://github.com/phplucidframe/phplucidframe/issues/3))
+* Rename `setReference()` to `getReference()` in [Seeder](https://phplucidframe.readthedocs.io/en/latest/database-seeding.htm).
 * Disable translation by default if not multilingual site
 * Disable translation by default when only one language is defined
 * Render 40* page directly without redirecting
@@ -93,7 +94,7 @@ Download at http://www.phplucidframe.com/downloads
 * Fix exception handler
 * Fix query for duplicate username check validation
 * Replace special chars with underscores for query placeholders
-* Fix base css styles for responsive and other miscellaneous fixes
+* Fix base CSS styles for responsive and other miscellaneous fixes
 * Change database table and field name convention
 * Fix `AsyncFileUploader` bug
 * Fix `schema:update` command for line break parsing on sql statement
