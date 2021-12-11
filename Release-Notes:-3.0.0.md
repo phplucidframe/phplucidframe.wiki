@@ -5,7 +5,7 @@ Download at http://www.phplucidframe.com/downloads
 ## What's New in Release 3.0
 
 * Implement PDO integration in replacement of mysqli
-* Add a new validation rule `unique`
+* Add a new validation rule [`unique`](https://phplucidframe.readthedocs.io/en/latest/forms.html#unique).
 * Enable [layout mode](https://phplucidframe.readthedocs.io/en/latest/application-structure.html#layout-mode) (`$lc_layoutMode`) by default
 * Add global [View](https://phplucidframe.readthedocs.io/en/latest/the-view.html) object to manage view and layout rendering; it is available via [`_app('view')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null).
 * Ability to include [block view (nested view)]((https://phplucidframe.readthedocs.io/en/latest/the-view.html#nested-views)) - `_app('view')->block('filename')`
@@ -16,7 +16,7 @@ Download at http://www.phplucidframe.com/downloads
 * Change `$lc_auth` structure with `$lc_auth['permissions']` (`$lc_auth['block']` removed) in `/inc/config.php`. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/authentication-and-authorization.html).
 * Replace `auth_access($perm)` with [`auth_can($perm)`](https://phplucidframe.readthedocs.io/en/latest/authentication-and-authorization.html#access-control-with-permissions-and-user-roles).
 * Add an option `setUploadAsOriginalFileName(true)` to `AsynFileUploader` for ability to upload file as original file name
-* Remove `$_auth` global object and make it available via `_app('auth')`
+* Remove `$_auth` global object and make it available via [`_app('auth')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null).
 * Add `token` property to the session object accessible via `_app('auth')->token`
 * Add a new option `entity` (a comma-separated list of entity names) to `db:seed` command, e.g., `php lucidframe db:seed --entity="posts,tags"`
 * Use the keywords `$and`, `$or`, `$not` for [AND, OR, NOT clauses for QueryBuilder](https://phplucidframe.readthedocs.io/en/latest/query-builder.html#complex-condition-using-and-or).
@@ -52,19 +52,19 @@ Download at http://www.phplucidframe.com/downloads
   * Return URI without query string from `_rr()`
 * Configuration changes
   * New config `$lc_assetVersion` in config
-  * Allow constants to define in `/inc/constants.php`
+  * [Allow constants to define](https://phplucidframe.readthedocs.io/en/latest/configuration-and-parameters.html) in `/inc/constants.php`
   * Allow `route.config.php` and `constants.php` in app and sub-sites. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/configuration-and-parameters.html).
   * Include SSL configuration `$lc_ssl` which is configurable in `/inc/parameter/{env}.php`
 * Pager changes
   * Add `className` property and set `htmlTag` without lt/gt char
   * Change `pager` class to `lc-pager`
-  * Add `/app/pager_helpers` including pager display callback for bootstrap pagination `pager_bootstrap()`
+  * Add `/app/pager_helpers` including pager display callback for bootstrap pagination [`pager_bootstrap()`](https://github.com/phplucidframe/phplucidframe/blob/master/app/helpers/pager_helper.php#L57),
   * Allow to add a callback function for Pager `display()` to customize pagination html
   * Pager saves the last page no in session and available from `session_set('lc_last_page')`
 * JS changes
   * Upgrade to jquery 3.5.1 and jquery ui 1.12.1
   * Make `$lc_baseDir` available in js by `LC.vars.baseDir`
-  * Create `LC.List` object to make list request, create/edit dialog and delete confirm dialog
+  * Create [`LC.List`](https://phplucidframe.readthedocs.io/en/latest/ajax-and-javascript-api.html#the-list) object to make list request, create/edit dialog and delete confirm dialog
   * Add optional `params` to ajax list request
   * Add `deleteCallback` option to ajax list init
   * Add js dependent updater [`LC.DependentUpdater`](https://phplucidframe.readthedocs.io/en/latest/ajax-and-javascript-api.html#lc-dependentupdater) in order to change another select dropdown upon on select dropdown change
@@ -103,7 +103,7 @@ Download at http://www.phplucidframe.com/downloads
 * Make page loading message center from js instead of css
 * Change to semi-colon for schema SQL statement parsing
 * Fix file name detect logic in Seeder
-* Add sample auth middleware
+* [Add sample auth middleware](https://github.com/phplucidframe/phplucidframe/blob/master/app/middleware/auth.php).
 * Fix clear value bug on form clear
 * Add condition array empty check in `andWhere()` and `orWhere()`
 * Remove the deprecated `Form` and `Page` variables from LC.js
