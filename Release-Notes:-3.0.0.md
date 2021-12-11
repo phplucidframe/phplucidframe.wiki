@@ -54,7 +54,7 @@ Download at http://www.phplucidframe.com/downloads
   * New config `$lc_assetVersion` in config
   * Allow constants to define in `/inc/constants.php`
   * Allow `route.config.php` and `constants.php` in app and sub-sites
-  * Include ssl configuration `$lc_ssl` which is configurable in /inc/parameter/{env}.php
+  * Include ssl configuration `$lc_ssl` which is configurable in `/inc/parameter/{env}.php`
 * Pager changes
   * Add `className` property and set `htmlTag` without lt/gt char
   * Change `pager` class to `lc-pager`
@@ -83,7 +83,7 @@ Download at http://www.phplucidframe.com/downloads
 ## Updates and fixes in Release 3.0.0
 
 * Change default database collation and charset to `utf8mb4`
-* Change S_PREFIX to ``__LC__``
+* Change `S_PREFIX` to ``__LC__``
 * Fix PHP 7.3 warning: `continue` targeting switch is equivalent to "break" ([#3](https://github.com/phplucidframe/phplucidframe/issues/3))
 * Disable translation by default if not multilingual site
 * Disable translation by default when only one language is defined
