@@ -27,7 +27,7 @@ Create a new database `lucid_sample`.
 
 Let's say, the db namespace is `sample`, add this in `/inc/parameters/development.php` for `db`:
 
-		// ...
+        // ...
         'sample' => array(
             'driver'    => 'mysql',
             'host'      => 'localhost',
