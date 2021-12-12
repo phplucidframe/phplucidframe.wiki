@@ -26,30 +26,30 @@ Download at http://www.phplucidframe.com/downloads
 * Change logic for autoload helpers by priority - (1) lib, (2) app, (3) sub-sites
 * Helper changes
   * Add a new helper [`_app($name, $value = null)`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null); the `$name` parameter accepts four values.
-  * Add new utility helper `_baseUrlWithProtocol()` to get base URL with protocol
+  * Add new utility helper [`_baseUrlWithProtocol()`](http://www.phplucidframe.com/api-doc/latest/function-_baseUrlWithProtocol.html) to get base URL with protocol
   * Add new utility helper [`_entity()`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#entity-table-dbnamespace-null) to create a new empty stdClass with properties mapping to the field names
-  * Add a new utility method `_isHttpPost()` to check if HTTP request is a POST request
-  * Add a new utility function `_en2myNum()` to convert English number to Myanmar number
-  * Add a new utility function `_nullFill($value)` to replace `$lc_nullFill`
+  * Add a new utility method [`_isHttpPost()`](http://www.phplucidframe.com/api-doc/latest/function-_isHttpPost.html) to check if HTTP request is a POST request
+  * Add a new utility function [`_en2myNum()`](http://www.phplucidframe.com/api-doc/latest/function-_en2myNum.html) to convert English number to Myanmar number
+  * Add a new utility function [`_nullFill($value)`](http://www.phplucidframe.com/api-doc/latest/function-_nullFill.html) to replace `$lc_nullFill`
   * Add a convenience method [`_cfgOption($name, $key)`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#cfgoption-name-key) to get the value of the array config variable by its key
-  * Add a new route utility method - `route_except()` to check if the current route URI is in the given exception list
-  * Add new db helpers - `db_save()`, `db_find()` and `db_findOrFail()`
-  * Add `db_findWithPager()` helper for simple pagination queries
-  * Add `db_raw()` function for db raw expression support
-  * Add auth helper `auth_roles()` to check if the authenticated user has the specific user roles
-  * Replace `_addvar()` with `_addJsVar()`; `_addvar()` is deprecated now
-  * Allow return current date/time from the date/time utility functions - `_fdate()` and `_fdatetime()` when no argument is passed; return empty string when the empty value is passed
+  * Add a new route utility method - [`route_except()`](http://www.phplucidframe.com/api-doc/latest/function-route_except.html) to check if the current route URI is in the given exception list
+  * Allow multiple arguments for the route helper function [`route_contain()`](http://www.phplucidframe.com/api-doc/latest/function-route_contain.html)
+  * Add `except` parameter to [`route_start($uri, array $except = array())`](http://www.phplucidframe.com/api-doc/latest/function-route_start.html) helper to check array of URI strings to be excluded
+  * Add new db helpers - [`db_save()`](http://www.phplucidframe.com/api-doc/latest/function-db_save.html), [`db_find()`](http://www.phplucidframe.com/api-doc/latest/function-db_find.html) and [`db_findOrFail()`](http://www.phplucidframe.com/api-doc/latest/function-db_findOrFail.html).
+  * Add [`db_findWithPager()`](http://www.phplucidframe.com/api-doc/latest/function-db_findWithPager.html) helper for simple pagination queries
+  * Add [`db_raw()`](http://www.phplucidframe.com/api-doc/latest/function-db_raw.html) function for db raw expression support
+  * Add auth helper [`auth_roles()`](http://www.phplucidframe.com/api-doc/latest/function-auth_roles.html) to check if the authenticated user has the specific user roles
+  * Replace `_addvar()` with [`_addJsVar()`](http://www.phplucidframe.com/api-doc/latest/function-_addJsVar.html); `_addvar()` is deprecated now
+  * Allow return current date/time from the date/time utility functions - [`_fdate()`](http://www.phplucidframe.com/api-doc/latest/function-_fdate.html) and [`_fdatetime()`](http://www.phplucidframe.com/api-doc/latest/function-_fdatetime.html) when no argument is passed; return empty string when the empty value is passed
   * Allow default value as second argument for [`_env()`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#env-name-default) helper
-  * Add `$forceJson` as third argument to `form_respond()` helper
-  * Add default value `env` to the helper `_p()` parameter; when calling `_p()` without argument, it will return the current environment name
-  * Change `_get($name = null)` and `_post($name = null)` to accept name parameter
-  * Add scope parameter to `_autoloadDir($dir, $scope = '')`
-  * Add explicit soft delete argument to `db_delete()` and `db_delete_multi()`
-  * Allow multiple arguments for the route helper function `route_contain()`
-  * Add `except` parameter to `route_start($uri, array $except = array())` helper to check array of URI strings to be excluded
-  * Fix `_js()`, `_css()` and `_img()` helpers for path processing: `_css('jquery-ui')` changed to `_css('jquery.ui')` and `_js('jquery-ui')` changed to `_js('jquery.ui')`
-  * Return empty if given time is empty in `_ftimeAgo($time, $format = 'M j Y')` helper
-  * Return URI without query string from `_rr()`
+  * Add `$forceJson` as third argument to [`form_respond()`](http://www.phplucidframe.com/api-doc/latest/function-form_respond.html) helper
+  * Add default value `env` to the helper [`_p()`](http://www.phplucidframe.com/api-doc/latest/function-_p.html) parameter; when calling `_p()` without argument, it will return the current environment name
+  * Change [`_get($name = null)`](http://www.phplucidframe.com/api-doc/latest/function-_get.html) and [`_post($name = null)`](http://www.phplucidframe.com/api-doc/latest/function-_post.html) to accept name parameter
+  * Add scope parameter to [`_autoloadDir($dir, $scope = '')`](http://www.phplucidframe.com/api-doc/latest/function-_autoloadDir.html).
+  * Add explicit soft delete argument to [`db_delete()`](http://www.phplucidframe.com/api-doc/latest/function-db_delete.html) and [`db_delete_multi()`](http://www.phplucidframe.com/api-doc/latest/function-db_delete_multi.html).
+  * Change [`_js()`](http://www.phplucidframe.com/api-doc/latest/function-_js.html), [`_css()`](http://www.phplucidframe.com/api-doc/latest/function-_css.html) and [`_img()`](http://www.phplucidframe.com/api-doc/latest/function-_img.html) helpers for path processing: `_css('jquery-ui')` changed to `_css('jquery.ui')` and `_js('jquery-ui')` changed to `_js('jquery.ui')`
+  * Return empty if given time is empty in [`_ftimeAgo($time, $format = 'M j Y')`](http://www.phplucidframe.com/api-doc/latest/function-_ftimeAgo.html) helper
+  * Return URI without query string from [`_rr()`](http://www.phplucidframe.com/api-doc/latest/function-_rr.html)
 * Configuration changes
   * New config `$lc_assetVersion` in config
   * [Allow constants to define](https://phplucidframe.readthedocs.io/en/latest/configuration-and-parameters.html) in `/inc/constants.php`
@@ -59,7 +59,7 @@ Download at http://www.phplucidframe.com/downloads
   * Add `className` property and set `htmlTag` without lt/gt char
   * Change `pager` class to `lc-pager`
   * Add `/app/pager_helpers` including pager display callback for bootstrap pagination [`pager_bootstrap()`](https://github.com/phplucidframe/phplucidframe/blob/master/app/helpers/pager_helper.php#L57),
-  * Allow to add a callback function for Pager `display()` to customize pagination html
+  * Allow to add a callback function for Pager [`display()`](http://www.phplucidframe.com/api-doc/latest/class-LucidFrame.Core.Pager.html#_display) to customize pagination html
   * Pager saves the last page no in session and available from `session_set('lc_last_page')`
 * JS changes
   * Upgrade to jquery 3.5.1 and jquery ui 1.12.1
@@ -85,7 +85,7 @@ Download at http://www.phplucidframe.com/downloads
 * Change default database collation and charset to `utf8mb4`
 * Change `S_PREFIX` to ``__LC__``
 * Fix PHP 7.3 warning: `continue` targeting switch is equivalent to "break" ([#3](https://github.com/phplucidframe/phplucidframe/issues/3))
-* Rename `setReference()` to `getReference()` in [Seeder](https://phplucidframe.readthedocs.io/en/latest/database-seeding.htm).
+* Rename `setReference()` to [`getReference()`](http://www.phplucidframe.com/api-doc/latest/class-LucidFrame.Core.Seeder.html#_getReference) in [Seeder](https://phplucidframe.readthedocs.io/en/latest/database-seeding.htm).
 * Disable translation by default if not multilingual site
 * Disable translation by default when only one language is defined
 * Render 40* page directly without redirecting
@@ -133,5 +133,5 @@ Download at http://www.phplucidframe.com/downloads
 * Change hook name parameter in AsynFileUploader
 * Remove the config `$lc_nullFill` usages
 * Fix naming convention for asset version config
-* ConsoleTable: Fill up the header columns to max row column count
+* [ConsoleTable](http://www.phplucidframe.com/api-doc/latest/class-LucidFrame.Console.ConsoleTable.html): Fill up the header columns to max row column count
 * Change default config date format `d-m-Y` to `d/m/Y`
