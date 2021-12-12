@@ -8,14 +8,14 @@ Download at http://www.phplucidframe.com/downloads
 * Add a new validation rule [`unique`](https://phplucidframe.readthedocs.io/en/latest/forms.html#unique).
 * Enable [layout mode](https://phplucidframe.readthedocs.io/en/latest/application-structure.html#layout-mode) (`$lc_layoutMode`) by default
 * Add global [View](https://phplucidframe.readthedocs.io/en/latest/the-view.html) object to manage view and layout rendering; it is available via [`_app('view')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null).
-* Ability to include [block view (nested view)]((https://phplucidframe.readthedocs.io/en/latest/the-view.html#nested-views)) - `_app('view')->block('filename')`
-* Ability to include head styles using `_app('view')->headStyle()` and head scripts using `_app('view')->headScript()` in view and layout. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/the-view.html#stylesheets-scripts-in-head).
+* Ability to include [block view (nested view)]((https://phplucidframe.readthedocs.io/en/latest/the-view.html#nested-views)) - [`_app('view')->block('filename')`](http://www.phplucidframe.com/api-doc/latest/class-LucidFrame.Core.View.html#_block).
+* Ability to include head styles using [`_app('view')->headStyle()`](http://www.phplucidframe.com/api-doc/latest/class-LucidFrame.Core.View.html#_headStyle) and head scripts using [`_app('view')->headScript()`](http://www.phplucidframe.com/api-doc/latest/class-LucidFrame.Core.View.html#_headScript) in view and layout. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/the-view.html#stylesheets-scripts-in-head).
 * Make `index.php` optional when there is `view.php` in a directory. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/application-structure.html#page-structure).
 * Make the connected database object is available via [`_app('db')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null).
 * Make page title accessible via [`_app('title')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null) and assignable such as `_app('title', 'Example title')`
 * Change `$lc_auth` structure with `$lc_auth['permissions']` (`$lc_auth['block']` removed) in `/inc/config.php`. [Check the documentation](https://phplucidframe.readthedocs.io/en/latest/authentication-and-authorization.html).
 * Replace `auth_access($perm)` with [`auth_can($perm)`](https://phplucidframe.readthedocs.io/en/latest/authentication-and-authorization.html#access-control-with-permissions-and-user-roles).
-* Add an option `setUploadAsOriginalFileName(true)` to `AsynFileUploader` for ability to upload file as original file name
+* Add an option [`setUploadAsOriginalFileName(true)`](http://www.phplucidframe.com/api-doc/latest/class-LucidFrame.File.AsynFileUploader.html#_setUploadAsOriginalFileName) to `AsynFileUploader` for ability to upload file as original file name
 * Remove `$_auth` global object and make it available via [`_app('auth')`](https://phplucidframe.readthedocs.io/en/latest/helpers.html#app-name-value-null).
 * Add `token` property to the session object accessible via `_app('auth')->token`
 * Add a new option `entity` (a comma-separated list of entity names) to `db:seed` command, e.g., `php lucidframe db:seed --entity="posts,tags"`
