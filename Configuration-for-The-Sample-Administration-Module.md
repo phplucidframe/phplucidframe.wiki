@@ -1,5 +1,5 @@
-For version 3.0, 
-- check [Configuration for The Sample Administration Module (version 3.0)](https://github.com/phplucidframe/phplucidframe/wiki/Configuration-for-The-Sample-Administration-Module-(version-3.0))
+For version 3.0 and above, 
+- check [Configuration for The Sample Administration Module (version 3.*)](https://github.com/phplucidframe/phplucidframe/wiki/Configuration-for-The-Sample-Administration-Module-(version-3.0))
 
 For version 2.1 and above, 
 - check [Configuration for The Sample Administration Module (version 2.1 and above)](https://github.com/phplucidframe/phplucidframe/wiki/Configuration-for-The-Sample-Administration-Module-(version-2.1-and-above))
