@@ -6,12 +6,25 @@ Download at http://www.phplucidframe.com/downloads
 
 * A new helper function `_curl()` helper
 * A new helper function `_mime2ext()` is added to convert MIME type to file extension.
-* A new helper function `db_findColumn()` is added to fetch a single field
-* A new helper function `form_select()` is added to render HTML select dropdown easily.
-* A new method `getList()` in QueryBuilder to return key/value array list.
-* A new method `getResultArray()` is added to QueryBuilder.
-* A new config `$lc_sharedNamespaces` is added to share auth session name
-* A new option `modalStyle` is added to `LC.List` for bootstrap modal support. The option allows the value to be one of `jquery` or `bootstrap`. Default is `jquery`.
+* A new helper function `db_findColumn()` is added to get a column result value of a single entity result from a database query.
+* A new helper function `form_select()` is added to render HTML select dropdown easily for array.
+* A new method `getList()` in QueryBuilder to to perform a query on the database and return key/value array list.
+* A new method `getResultArray()` is added to QueryBuilder to perform a query on the database and return the array of all results in associate array
+* A new config `$lc_sharedNamespaces` is added to share auth session name for each sub-site such as
+```
+$lc_sharedNamespaces = array(
+    /* 'virtual_folder_name (namespace)'  => 'shared namespace' */
+    // 'admin' => 'default', // if you enable this, the admin site will use 'default' for session name group, otherwise 'admin' as defined above
+);
+```
+* A new option `modalStyle` is added to `LC.List` for bootstrap modal support. The option allows the value to be one of `jquery` or `bootstrap`. Default is `jquery`
+```
+LC.List.init({
+    // ...
+    modalStyle: 'bootstrap', // or jquery
+    // ...
+});
+```
 * `parameter.env.inc` is renamed to `env.inc`.
 * A new option `host` is added to `.env.inc` so that `_host()` helper returns it as fallback.
 * The second argument `$data` array for default data is accepted in `_entity()` helper
