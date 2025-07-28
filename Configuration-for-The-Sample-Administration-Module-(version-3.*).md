@@ -14,7 +14,7 @@ PHPLucidFrame provides a sample administration module to try out and to check th
 
 ## 1. Download Boilerplate Code
 
-- [Download the boilerplate code 3.*](https://github.com/phplucidframe/admin-boilerplate/archive/v3.3.0.zip) and extract it.
+- [Download the boilerplate code 3.*](https://github.com/phplucidframe/admin-boilerplate/archive/v3.5.0.zip) and extract it.
 - Change the directory name to `admin`
 - Put it into your phplucidframe project `app` directory, so it should be `/YourProjectName/app/admin`
 
