@@ -68,4 +68,4 @@ You can compare the changes across the release versions by going to `https://git
 
 ## Download
 
-Download at http://phplucidframe.github.io/downloads
+Download at https://phplucidframe.com/downloads
