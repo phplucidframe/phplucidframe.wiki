@@ -2,6 +2,7 @@
 * [Configuration for The Sample Administration Module](https://github.com/phplucidframe/phplucidframe/wiki/Configuration-for-The-Sample-Administration-Module)
 * [Configuration for The Sample Administration Module (version 3.*)](https://github.com/phplucidframe/phplucidframe/wiki/Configuration-for-The-Sample-Administration-Module-(version-3.*))
 * [Configuration for The Sample Administration Module (version 2.1 and above)](https://github.com/phplucidframe/phplucidframe/wiki/Configuration-for-The-Sample-Administration-Module-(version-2.1-and-above))
+* [Release 3.5.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-3.5.0)
 * [Release 3.4.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-3.4.0)
 * [Release 3.3.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-3.3.0)
 * [Release 3.2.0](https://github.com/phplucidframe/phplucidframe/wiki/Release-Notes:-3.2.0)
